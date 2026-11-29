@@ -1,5 +1,65 @@
 [
   {
+    "id": "auto-82207b12919d",
+    "date": "2026-11-28",
+    "source": "TechCrunch",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "summary": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team.",
+    "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-5abb7c783700",
+    "date": "2026-11-28",
+    "source": "TechCrunch",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "summary": "After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own.",
+    "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-73f44d865de3",
+    "date": "2026-11-28",
+    "source": "The Verge",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "summary": "A new AI Recompose feature for One UI could let you reframe photos in 3D. A new AI Recompose feature for One UI could let you reframe photos in 3D. Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it.",
+    "sourceUrl": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-765ab0a36bed",
     "date": "2026-11-28",
     "source": "TechCrunch",
@@ -580,73 +640,6 @@
     "themes": [
       "agents",
       "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-929f2b2360df",
-    "date": "2026-11-25",
-    "source": "The Verge",
-    "title": "Has vibe coding made open source the new normal for synths?",
-    "summary": "Companies like Akai have decided to embrace the modding community rather than resist vibe coders. Other companies have also embraced the modding community. Elektron is less thrilled about the emergence of vibe-coded mods.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-c82ab5c57408",
-    "date": "2026-11-24",
-    "source": "The Verge",
-    "title": "Jensen Huang deepfakes are the hot new AI slop",
-    "summary": "Jensen Huang is partying it up in Ibiza. The Instagram account behind the Ibiza one has made three Huang deepfakes so far, all remakes of the same scene. Ultimately, all any of it meant was more power for Nvidia and more power for Jensen Huang.",
-    "sourceUrl": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-3c6728c1bfd1",
-    "date": "2026-11-24",
-    "source": "OpenAI",
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "summary": "An internal research model matched or outperformed specialized models on many protein design tasks.",
-    "sourceUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "ethics",
-      "data"
     ],
     "resources": []
   },
