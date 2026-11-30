@@ -1,5 +1,515 @@
 [
   {
+    "id": "auto-35b69391322d",
+    "date": "2026-11-30",
+    "source": "Google AI Blog",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "summary": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months.",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product"
+    ],
+    "themes": [
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4dbb5820bd85",
+    "date": "2026-11-30",
+    "source": "Hugging Face",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "summary": "The architecture of each Olmicro model. Training token counts include pretraining, mid-training, and long-context extension. Training budgets increase with model size.",
+    "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-7d9b2122caf5",
+    "date": "2026-11-30",
+    "source": "Hugging Face",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "summary": "Today the Docling team at IBM is releasing Granite Docling V2: two compact, open models that turn any page into a complete, structured document in a single step, with every element in its place. Granite Docling V2 is the next step after SmolDocling and Granite Docling 258M.",
+    "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-39c5aa0c0843",
+    "date": "2026-11-30",
+    "source": "Hugging Face",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "summary": "Top-down taxonomy classification covers already known failure modes. Primary cause of failure according to Scale AI's taxonomy, by benchmark. Left: failure modes graded Good.",
+    "sourceUrl": "https://huggingface.co/blog/nvidia/autofa",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-3032eb2f1af8",
+    "date": "2026-11-30",
+    "source": "Hugging Face",
+    "title": "Edge AI in wonderland",
+    "summary": "For example, take the Qwen3-TTS 0.6B Base TTS model. This remarkably compact 31-million-parameter model can generate impressively natural-sounding speech. With just 31 million parameters, this incredibly compact, single-language model brings natural speech synthesis to even more resource-constrained devices.",
+    "sourceUrl": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f9dae32f42f3",
+    "date": "2026-11-30",
+    "source": "TechCrunch",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "summary": "Molecule.one isn’t the first group to consider robotic labs. Two days later, Molecule.one’s robotic lab performed the experiments, and six days after that, Maria’s AI model analyzed the results. In one final run, the automated lab performed seven one-pot experiments and produced the desired change six times.",
+    "sourceUrl": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-92f5c5934749",
+    "date": "2026-11-30",
+    "source": "TechCrunch",
+    "title": "Google backtracks on controversial AI training policy",
+    "summary": "The policy allowed Google to train AI on users’ history associated with its services, like Google Search, Maps, Shopping, Google Flights, Google Hotels, Google News, and Google Translate. On Monday, Google said that it will now decouple users’ search history from allowing the data to be used for AI training.",
+    "sourceUrl": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-bed6adc593b1",
+    "date": "2026-11-30",
+    "source": "TechCrunch",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "summary": "Crucially, Fleet Intelligence does not provide data directly to Nvidia and cannot unilaterally identify smuggled inventory. Since Huang’s reinstatement, Nvidia’s cutting-edge Blackwell GPUs — which are banned from export to China — have been located at a Megaspeed-linked data center in China.",
+    "sourceUrl": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f835f19ea21a",
+    "date": "2026-11-30",
+    "source": "TechCrunch",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "summary": "“One could imagine future AI models that autonomously build their successor, which in turn builds its successor, all without any human intervention and understanding,” Amodei wrote.",
+    "sourceUrl": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-5ef5a78ad390",
+    "date": "2026-11-30",
+    "source": "TechCrunch",
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "summary": "Gigabyte, a Taiwanese AI server maker using Nvidia chips, said on Monday it traced shipping records showing AI servers with advanced Nvidia-powered equipment, reportedly found in Shanghai, were initially delivered to a buyer in Malaysia in late 2025.",
+    "sourceUrl": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-5f7e63feb792",
+    "date": "2026-11-30",
+    "source": "TechCrunch",
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "summary": "Apple isn’t alone in pursuing news partnership deals. OpenAI has agreements with Associated Press, News Corp, The Atlantic, Financial Times, Axios, Condé Nast, Hearst, Vox Media, The Washington Post, and others. And Meta has agreements with People Inc., CNN, Fox News, USA Today, and Le Monde, and others.",
+    "sourceUrl": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-80ee505f242e",
+    "date": "2026-11-30",
+    "source": "TechCrunch",
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "summary": "Last year, they co-founded Caelus Space, a startup whose proprietary AI models assess tiny movements in rocks, soil, and man-made structures to identify early signs of instability. Using satellites to monitor ground movement isn’t new.",
+    "sourceUrl": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f29e0c690520",
+    "date": "2026-11-30",
+    "source": "TechCrunch",
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "summary": "Williams said he believes demand for CPUs could eventually surpass GPUs as more AI inference workloads get handled by general-purpose processors. Nuvacore’s seed round, which closed just months earlier, was led by Sequoia Capital. Marina Temkin is a venture capital and startups reporter at TechCrunch.",
+    "sourceUrl": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-d65e012765b4",
+    "date": "2026-11-30",
+    "source": "TechCrunch",
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "summary": "The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word documents, spreadsheets and presentation tools. Quick Docs will enter preview in December, followed by Quick Sheets and Quick Slides in January 2027.",
+    "sourceUrl": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-707585796694",
+    "date": "2026-11-30",
+    "source": "MIT Technology Review",
+    "title": "Here’s what you need to know about AI’s potential threat to encryption",
+    "summary": "The difficulty of factoring large numbers is the key to RSA encryption, which underpins the security of many online systems. There is already an algorithm—Shor’s algorithm—that can do factoring in polynomial time, but it requires a quantum computer that has not yet been built.",
+    "sourceUrl": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-08654c12bf15",
+    "date": "2026-11-30",
+    "source": "MIT Technology Review",
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "summary": "Even Hollywood comes to Greater Zurich. Dealroom ranks ETH Zurich first in Europe for robotics spinout value: 32 spinouts worth a combined $2.9 billion. This content was produced by the Greater Zurich Area.",
+    "sourceUrl": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-764b97b04e88",
+    "date": "2026-11-30",
+    "source": "MIT Technology Review",
+    "title": "AI learns from us. How can we learn from AI?",
+    "summary": "Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. Understanding what neural networks have learned, and ensuring that humans can take advantage of that understanding, was simply too important.",
+    "sourceUrl": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "marketing",
+      "ops",
+      "product"
+    ],
+    "themes": [
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-82110fbe1c34",
+    "date": "2026-11-30",
+    "source": "The Verge",
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "summary": "New commercial partnerships will give Siri AI access to recent news from publishers like the AP, CNN, and the BBC. New commercial partnerships will give Siri AI access to recent news from publishers like the AP, CNN, and the BBC.",
+    "sourceUrl": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-bce8acca81d3",
+    "date": "2026-11-30",
+    "source": "The Verge",
+    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+    "summary": "Dario Amodei says Anthropic will delay pretraining its next-gen models by 60 to 90 days. Dario Amodei says Anthropic will delay pretraining its next-gen models by 60 to 90 days.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-5061806588bf",
+    "date": "2026-11-30",
+    "source": "The Verge",
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "summary": "New roles have been created to monitor compliance and security company-wide at Nvidia. New roles have been created to monitor compliance and security company-wide at Nvidia.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-b497ed89e6c3",
+    "date": "2026-11-30",
+    "source": "The Verge",
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "summary": "It used AI coding agents to help build its new Quick Docs, Sheets, and Slides apps.﻿\nIt used AI coding agents to help build its new Quick Docs, Sheets, and Slides apps.﻿\nAmazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
+    "sourceUrl": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-cc89761acfdc",
+    "date": "2026-11-29",
+    "source": "TechCrunch",
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "summary": "One is Xpanceo, a Dubai-based smart lens maker. “The first fully integrated prototype is planned for early 2027, combining image display, wireless power, connectivity and health monitoring,” Volkov said. Xpanceo sees existing contact lens wearers as a potential early market for its smart contact lenses.",
+    "sourceUrl": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-bffeba8e8f5b",
+    "date": "2026-11-29",
+    "source": "TechCrunch",
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "summary": "Apparently, Kyle started out by using AI to improve his photos on Hinge — photos he credited with helping him get lots of matches. Kyle’s dates took place in New York, which is a one-party consent state — so legally speaking, he didn’t need his date’s consent to record.",
+    "sourceUrl": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-ab5e1d380a43",
+    "date": "2026-11-29",
+    "source": "TechCrunch",
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "summary": "The startup, he said, was targeting $20 million to $25 million in annual recurring revenue by the end of 2025 and $60 million to $70 million within a year.",
+    "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-5e8e56494bfe",
+    "date": "2026-11-29",
+    "source": "The Verge",
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "summary": "Huang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday\nHuang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday\nNvidia’s on-again, off-again CEO is scheduled to testify before both houses of Congress this week.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
     "id": "auto-82207b12919d",
     "date": "2026-11-28",
     "source": "TechCrunch",
@@ -99,547 +609,6 @@
     "themes": [
       "llm",
       "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-24644713102c",
-    "date": "2026-11-27",
-    "source": "The Verge",
-    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-    "summary": "You can have a good time brewing up widgets — as long as you don’t expect too much.﻿\nYou can have a good time brewing up widgets — as long as you don’t expect too much.﻿\nAside from dealing with my calendar, there’s one thing I want AI to do: tell me if I’m about to miss the bus. What I need is a widget.",
-    "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-94305b427e5a",
-    "date": "2026-11-26",
-    "source": "TechCrunch",
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "summary": "According to the Journal, Nvidia has told manufacturing partners, including Dell and Super Micro, to hit pause on server shipments to Malaysia, Singapore, Thailand, and Indonesia for an unspecified period as it assesses whether its regional partners are meeting U.S.",
-    "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-e5c5d8632474",
-    "date": "2026-11-26",
-    "source": "TechCrunch",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "summary": "The video game industry is already grappling with the threat of AI. The stock prices of several video game companies faltered around the time of Project Genie’s release, perhaps because of investors’ uncertainty about the future relevance of video game developers.",
-    "sourceUrl": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-02a088434703",
-    "date": "2026-11-26",
-    "source": "Hugging Face",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "summary": "The llama.cpp × AMD Benchmark dashboard is available on Hugging Face. You can choose Hardware, Model, and llama.cpp build in the Configuration sidebar. Standard results use <build>/<hardware>/<model>/<quant>.jsonl.",
-    "sourceUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d3aa48daa62d",
-    "date": "2026-11-26",
-    "source": "Hugging Face",
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "summary": "Supervised fine-tuning (SFT) spanning text, layout, tables, charts, and multilingual documents. Parse 2.0 uses one trial per point; Parse 3.5 shows three-trial medians. At 512, Parse 3.5 reaches 13.48 pages/s without speculation and 20.44 pages/s with DFlash2, versus 2.98 for Parse 2.0.",
-    "sourceUrl": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-c01600d41603",
-    "date": "2026-11-26",
-    "source": "Hugging Face",
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "summary": "At checkpoint 75, the four-agent team solved 26 of 32 held-out problems (81.25%). Each update uses about 150 team attempts. In the dashboard, compare team/success, team/messages and team/tokens over training.",
-    "sourceUrl": "https://huggingface.co/blog/training-swarms",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-c0f2de19f056",
-    "date": "2026-11-26",
-    "source": "The Verge",
-    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-    "summary": "A bipartisan coalition of AGs say Character.AI is planning to sell the personal data of minors to the highest bidder. A bipartisan coalition of AGs say Character.AI is planning to sell the personal data of minors to the highest bidder.",
-    "sourceUrl": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-    "auto": true,
-    "metiers": [
-      "management",
-      "marketing",
-      "ops",
-      "product"
-    ],
-    "themes": [
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-37b5c9ba9326",
-    "date": "2026-11-25",
-    "source": "Hugging Face",
-    "title": "Where scientists draw the line on AI agents",
-    "summary": "But delegating research tasks creates a corresponding need to verify the work an AI system performs. Our interviews suggest how evaluations of AI agents for scientific research could better reflect these concerns.",
-    "sourceUrl": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d8d6777ecf09",
-    "date": "2026-11-25",
-    "source": "Hugging Face",
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "summary": "Across 46 valid benchmark runs, single-user decode went from 136 to 190.6 tok/s (+40%) (ahead of the 167.7 tok/s community SGLang + DSpark benchmark on LocalMaxxing for the same GPU) and 8-user aggregate throughput went from ~570 to 716 tok/s (+26%) using vLLM nightly with DSpark speculative decoding.",
-    "sourceUrl": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-707319c903aa",
-    "date": "2026-11-25",
-    "source": "TechCrunch",
-    "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-    "summary": "S&P Global Ratings, one of the three major credit rating agencies, is considering downgrading Nvidia’s rating, citing concerns about the company’s management and governance practices. Although Nvidia is certain to keep its investment-grade rating, a downgrade could raise its borrowing costs.",
-    "sourceUrl": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-dc85126b0ac7",
-    "date": "2026-11-25",
-    "source": "TechCrunch",
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "summary": "An OpenAI spokesperson told TechCrunch that while most users are not expected to face more frequent usage resets, a small fraction of its heaviest users may hit their limits sooner. Under the new system, Chat and Work will share a single usage meter across ChatGPT, the OpenAI spokesperson told TechCrunch.",
-    "sourceUrl": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-fb5a7d58c9a9",
-    "date": "2026-11-25",
-    "source": "TechCrunch",
-    "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-    "summary": "When Jensen Huang gave his first all-hands address since returning as CEO, there was an odd emphasis on Nvidia’s code of conduct. That’s the risk Huang now faces at Nvidia. “There it’s much, much harder to deal with.”\nIn that context, Huang’s stutter-step over the code of conduct is easier to understand.",
-    "sourceUrl": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-00d3c793baf9",
-    "date": "2026-11-25",
-    "source": "TechCrunch",
-    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "summary": "Anthropic CEO Dario Amodei is pushing back against claims that Anthropic believes we should “surrender human free will” to AI systems. Amodei suggested drawing a line at recursive self-improvement (RSI), or AI that can improve itself without human assistance.",
-    "sourceUrl": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-4f0b7bfbd5a5",
-    "date": "2026-11-25",
-    "source": "TechCrunch",
-    "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-    "summary": "Santa won’t be delivering any AI chatbot toys to New York kids this Christmas. The bill makes New York the second state after California to institute a ban on AI toys. The Common Sense Media study found that AI toys can undermine children’s human relationships and expose them to inappropriate content.",
-    "sourceUrl": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-16ddaf7683c8",
-    "date": "2026-11-25",
-    "source": "TechCrunch",
-    "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-    "summary": "In addition, the sale would involve other personal data, like IP addresses, the statements said. “Character.AI promised consumers that their data would not be sold. Connecticut Attorney General William Tong also criticized Character.ai’s business model.",
-    "sourceUrl": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-ceecf9e348f1",
-    "date": "2026-11-25",
-    "source": "The Verge",
-    "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-    "summary": "The patent details how My Channel might be able to connect to other streaming services — which would give it even more information about users and, presumably, access to useful training data for video generation.",
-    "sourceUrl": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-6359c2ce0900",
-    "date": "2026-11-25",
-    "source": "The Verge",
-    "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-    "summary": "SpaceX aims to power AI capabilities here on Earth with its ‘Starmind’ constellation. SpaceX aims to power AI capabilities here on Earth with its ‘Starmind’ constellation. SpaceX has described its Starmind project as a way to “capture solar energy in space to power” AI capabilities on Earth.",
-    "sourceUrl": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-d0a3a7f662b5",
-    "date": "2026-11-25",
-    "source": "Hugging Face",
-    "title": "An Indic Voice Agent with CUGA",
-    "summary": "We built a small voice agent to close that gap, using CUGA as the agent harness. CUGA (ConfigUrable Generalist Agent) is IBM Research's open-source agent harness. You can also swap speech providers without touching the agent.",
-    "sourceUrl": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-b47f021e12d7",
-    "date": "2026-11-25",
-    "source": "TechCrunch",
-    "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-    "summary": "Her company, Arizona Land Consulting, assembles data center sites for developers, hyperscalers, AI labs and neoclouds, giving her a view into who’s buying, what makes a site viable and where projects are running into trouble.",
-    "sourceUrl": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-61cb6e1f95ec",
-    "date": "2026-11-25",
-    "source": "TechCrunch",
-    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-    "summary": "Amazon may be having a change of heart about Meta’s AI agent, Muse. One of Amazon’s biggest concerns is how third-party shopping agents like Muse could affect its advertising business. Any potential agreement between Amazon and Meta would reportedly require approval from both companies’ CEOs, Fortune also reported.",
-    "sourceUrl": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-958b4d502f59",
-    "date": "2026-11-25",
-    "source": "TechCrunch",
-    "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-    "summary": "Jensen Huang’s return as CEO to Nvidia hasn’t eased the scrutiny the company confronts. The central question for investigators is what Nvidia knew about where those chips ended up, and whether Huang’s affair with a Megaspeed executive gave the company reason to doubt Megaspeed’s assurances.",
-    "sourceUrl": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-05f887d0221c",
-    "date": "2026-11-25",
-    "source": "TechCrunch",
-    "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-    "summary": "Nvidia’s chairman had effectively ruled out Huang’s return just last week. Filed on Nvidia’s behalf against the directors themselves, the suit alleges the board ignored red flags about Huang’s relationship with suspected Chinese spy Alice Huang. You don’t think Nvidia needed Huang back?",
-    "sourceUrl": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-cb4782794f2f",
-    "date": "2026-11-25",
-    "source": "MIT Technology Review",
-    "title": "AI is straining America’s open records systems",
-    "summary": "Last year, those requests started coming quarterly. “I’m happy to answer public records requests from people,” says Rowe, who recently moved into a position at a nearby town. Meanwhile, the requests keep increasing.",
-    "sourceUrl": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-6b1c4ab3d056",
-    "date": "2026-11-25",
-    "source": "The Verge",
-    "title": "Nothing offers a full look at its AI earbuds and charging case",
-    "summary": "The Ear Note buds look similar to Nothing’s previous earbuds, but now their case doubles as an AI-connected note taker for conversations. The Ear Note buds look similar to Nothing’s previous earbuds, but now their case doubles as an AI-connected note taker for conversations.",
-    "sourceUrl": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-e1845ee0b548",
-    "date": "2026-11-25",
-    "source": "The Verge",
-    "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-    "summary": "Amazon is concerned that Muse AI could have an impact on its advertising revenue, according to Fortune. Amazon is concerned that Muse AI could have an impact on its advertising revenue, according to Fortune.",
-    "sourceUrl": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "genai-product"
     ],
     "resources": []
   },
