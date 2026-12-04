@@ -1,140 +1,224 @@
 [
   {
-    "id": "auto-89c5d2b005a4",
+    "id": "auto-dbb2285f26a4",
+    "date": "2026-12-04",
+    "source": "Hugging Face",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "summary": "Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face! We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints.",
+    "sourceUrl": "https://huggingface.co/blog/qwen4",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-8b6fa013cae6",
+    "date": "2026-12-04",
+    "source": "TechCrunch",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "summary": "Senators questioned Huang on whether Nvidia had done enough to vet downstream customers. government determines that it is policy,” Huang said. For the first time, Huang directly confirmed his relationship with Alice Huang, former Megaspeed CEO.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-65c68bfa98c8",
+    "date": "2026-12-04",
+    "source": "TechCrunch",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "summary": "Warren: …You’re under oath now, so tell me: Were NVIDIA’s chips in fact being diverted to China when you made these statements? Did you make those statements? Huang, I will remind you that you are under oath.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-ec02305e0a9f",
+    "date": "2026-12-03",
+    "source": "OpenAI",
+    "title": "How we measure alignment",
+    "summary": "Whether models fail to follow Model Spec principles. These evals help us understand model behavior in environments designed to elicit known misbehavior. Observations from training and deployment complement our static evals, providing evidence about model behavior across a wider range of tasks and environments.",
+    "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-cf4c73d79350",
+    "date": "2026-12-03",
+    "source": "OpenAI",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. NightFalcon workflow, from mapping application code to vulnerability reporting.",
+    "sourceUrl": "https://openai.com/business/customer-stories/intuit",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-66a22631f353",
+    "date": "2026-12-03",
+    "source": "OpenAI",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "summary": "Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients. “Make sure the clients really feel the results,” Benamram suggests. “The pace of change and the capabilities are really astonishing,” Benamram says.",
+    "sourceUrl": "https://openai.com/business/customer-stories/pillsbury",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-cc1f9018dde7",
+    "date": "2026-12-03",
+    "source": "Google AI Blog",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "summary": "You can send one system_input step per turn directly before user_input, containing text content, tool updates, or both. Only updating function tools via added_tools and removed_tools is currently supported and not MCP server tools.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-37e2b0d2c2bf",
+    "date": "2026-12-03",
+    "source": "Google AI Blog",
+    "title": "The latest AI news we announced in November 2026",
+    "summary": "It’s rolling out now through the Gemini API in Google AI Studio, Gemini for Google Workspace, and in the Gemini app and Google Antigravity for Google AI Pro and Ultra subscribers. Hand off everyday chores to Gemini. Pre-order our new intelligent eyewear with hands-free Gemini.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-7269235ed2cd",
+    "date": "2026-12-03",
+    "source": "Google AI Blog",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "summary": "People are asking Gemini for gift ideas for the people on their list. Open the Gemini app to try these prompts yourself. English activity in the Gemini app from users with Gemini Apps Activity turned on (Oct.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c794660dc50f",
     "date": "2026-12-03",
     "source": "Hugging Face",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "summary": "VisionPsy2 solves these problems. Every larger model shown scores below VisionPsy2-850M. VisionPsy2-850M retains the full Qwen3.5-0.8B architecture.",
-    "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "summary": "Molmo 3’s mask decoder. Beyond 3D perception, Molmo 3 performs well on visual grounding tasks. Molmo 3 maintains nearly the same average performance as Molmo 2 across image and video question answering, tracking, and pointing benchmarks.",
+    "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
     "auto": true,
     "metiers": [
       "csm",
       "management",
       "ops",
       "product",
-      "sales",
       "tech"
     ],
     "themes": [
       "llm",
-      "automation",
       "ethics",
       "data"
     ],
     "resources": []
   },
   {
-    "id": "auto-c3f4a4d6dd26",
+    "id": "auto-7b3f4e64074c",
     "date": "2026-12-03",
     "source": "TechCrunch",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "summary": "In August, OpenAI brazenly declared it would cut off Cursor’s access to its models starting November 12 because SpaceX had bought the AI coding product. When November 12 arrived, OpenAI said it would extend the cut-off date.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-f2921a416040",
-    "date": "2026-12-02",
-    "source": "OpenAI",
-    "title": "The demand for frontier intelligence",
-    "summary": "Technical roles and departments use frontier models more often. Departments with larger gains in benchmark performance see faster growth in frontier-model usage.",
-    "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-94e1925493f4",
-    "date": "2026-12-02",
-    "source": "OpenAI",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "summary": "Yoshida started using Codex in May 2025. Every day, Yoshida’s dot automatically posts employees’ ChatGPT usage in Slack. Yoshida’s dot uses the Slack thread to clarify what’s wrong.",
-    "sourceUrl": "https://openai.com/business/customer-stories/leave-a-nest",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a7ba952ed867",
-    "date": "2026-12-02",
-    "source": "OpenAI",
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "summary": "Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex.",
-    "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-97eeb16efc6f",
-    "date": "2026-12-02",
-    "source": "OpenAI",
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
-    "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-257bab04e1f6",
-    "date": "2026-12-02",
-    "source": "OpenAI",
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development. GoDaddy relies on Daybreak Blue and Red for different parts of its security workflow.",
-    "sourceUrl": "https://openai.com/business/customer-stories/godaddy",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-f9f78bf75028",
-    "date": "2026-12-02",
-    "source": "OpenAI",
-    "title": "Momentic builds software tests that adapt as products change",
-    "summary": "Using GPT‑6.2 Sol and GPT‑6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build. Commits tested by Momentic (Sept. 2026)\nTests run for customers (Sept.",
-    "sourceUrl": "https://openai.com/business/customer-stories/momentic",
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "summary": "Jha expects these agents to account for a significant portion of Emergent’s future revenue. Emergent will not initially share revenue with Google under the partnership, Jha told TechCrunch. Meanwhile, another Indian vibe-coding startup, Rocket.new, told users last week it will shut down Dec.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
     "auto": true,
     "metiers": [
       "csm",
@@ -148,18 +232,330 @@
       "llm",
       "agents",
       "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-7f7949af0e25",
+    "date": "2026-12-03",
+    "source": "TechCrunch",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "summary": "Index providers like SemiAnalysis, Silicon Data, and Ornn all show spot prices remaining fairly steady, despite some short-term effects from new regulations. Still, rental prices matter to Nvidia because they indicate how quickly cloud providers can pay back the lenders who financed the chips.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
       "ethics",
       "data"
     ],
     "resources": []
   },
   {
-    "id": "auto-472e764eb88a",
-    "date": "2026-12-02",
-    "source": "OpenAI",
-    "title": "Bringing dots to more people in ChatGPT",
-    "summary": "Now with ChatGPT Plus, you get a remarkably capable, proactive assistant. They learn what matters to you, get things done your way, and find ways to help before you ask. Your dot can use context from the apps you choose to connect to spot changes you might have missed and flag them before you ask.",
-    "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "id": "auto-03329e0b5db7",
+    "date": "2026-12-03",
+    "source": "TechCrunch",
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "summary": "“It is my belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China,” Huang said on Thursday. Specifically, Megaspeed reportedly bought $4.6 billion in Nvidia chips but was put on Nvidia’s “no sell” list in 2025.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-1c806ea541cd",
+    "date": "2026-12-03",
+    "source": "TechCrunch",
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "summary": "Did you have a sexual affair with a senior employee at your company?” Senator John Kennedy (R-LA) asked Huang. “Yes, sir, I did,” Huang said. “You’re still employed.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f87e4b793237",
+    "date": "2026-12-03",
+    "source": "TechCrunch",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted Nvidia’s efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers on Thursday.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-6f8cabe9a17b",
+    "date": "2026-12-03",
+    "source": "TechCrunch",
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "summary": "Aikido Security, a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup. The latest investment quadruples Aikido’s valuation from $1 billion in January.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-01e04018a78a",
+    "date": "2026-12-03",
+    "source": "TechCrunch",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "summary": "Huang lied about his affair with the suspected Chinese spy. Huang is not some bumbling fool. Huang to make billions of dollars selling chips to front companies for China, and let America’s security be damned.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-8bf746c01fd1",
+    "date": "2026-12-03",
+    "source": "TechCrunch",
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "summary": "The Browser Company is shutting down the Arc browser later this month. Dew additionally features a command bar to navigate through the browser and perform searches. The browser advertises plenty of AI features, too.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-b76bbd0cca2f",
+    "date": "2026-12-03",
+    "source": "TechCrunch",
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "summary": "WordPress.com parent Automattic said on Thursday that it has acquired Miles, an AI design agent tool for WordPress. Miles is built by Andy Peatling, whose startup BuddyPress was also acquired by Automattic back in 2008.",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-67e1399c1f67",
+    "date": "2026-12-03",
+    "source": "MIT Technology Review",
+    "title": "Rethinking governance for AI at scale",
+    "summary": "To dig into how organizations are accomplishing this (or falling short), MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-9f8537e6809c",
+    "date": "2026-12-03",
+    "source": "MIT Technology Review",
+    "title": "Building for two complementary modes of AI work",
+    "summary": "According to Bashir, DevRev thinks about autonomy on a four-level scale (a hierarchy that resembles Gartner’s AI Agent Autonomy Levels):\nFrom a workflow-design perspective, deciding how much authority to grant a system requires posing a more pointed question: Does having a human in the loop improve the outcome?",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-a9a9d5e638d8",
+    "date": "2026-12-03",
+    "source": "The Verge",
+    "title": "Silicon Valley, is this your king?",
+    "summary": "Does Huang imagine Trump will protect him here? Huang’s buddy Trump is a lame duck. Foghorn Leghorn wasn’t the only Republican coming for Huang.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-dd6541651691",
+    "date": "2026-12-03",
+    "source": "The Verge",
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "summary": "There is newfound urgency to switching to post-quantum cryptography. There is newfound urgency to switching to post-quantum cryptography. Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-868471174bd5",
+    "date": "2026-12-03",
+    "source": "The Verge",
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "summary": "The complaint isn’t legally binding, but advocates hope it could fuel future legal challenges against AI companies. OpenAI is failing to prevent “human rights harms” brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-fedddc22261c",
+    "date": "2026-12-03",
+    "source": "The Verge",
+    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+    "summary": "Pillowfort is another AI game-making experiment from Google. Pillowfort is another AI game-making experiment from Google. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfort to build games.",
+    "sourceUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-016489a39aed",
+    "date": "2026-12-03",
+    "source": "The Verge",
+    "title": "My AI shopping agent failed me on Black Friday",
+    "summary": "I instructed Muse to browse Walmart for the item. Next, I tried to buy AirPods from Walmart, this time by connecting Muse and my Walmart account directly, a feature launched right before Thanksgiving. Was anyone able to buy Apple products from Walmart via Muse during the busiest shopping season?",
+    "sourceUrl": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-09a2823483df",
+    "date": "2026-12-03",
+    "source": "The Verge",
+    "title": "LinkedIn still has a ton of AI posts",
+    "summary": "The number of LinkedIn posts flagged as AI-generated increased even after it announced a policy to limit AI slop.﻿\nThe number of LinkedIn posts flagged as AI-generated increased even after it announced a policy to limit AI slop.﻿\nThe AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-20e06bbc9ff7",
+    "date": "2026-12-03",
+    "source": "The Verge",
+    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "summary": "AI-enabled toys found to say sexual, inappropriate, or dangerous things have been de-listed from Amazon.﻿\nAI-enabled toys found to say sexual, inappropriate, or dangerous things have been de-listed from Amazon.﻿\nAmazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn’t have appropriate guardrails for interacting with children.",
+    "sourceUrl": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
     "auto": true,
     "metiers": [
       "management",
@@ -174,12 +570,24 @@
     "resources": []
   },
   {
-    "id": "auto-622a06fa28d8",
-    "date": "2026-12-02",
-    "source": "Hugging Face",
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "summary": "Training on live websites introduces some practical challenges. MolmoWeb 2 27B outperforms prior web agents with open training recipes in our evaluations, and on several measures, it outperforms some proprietary models.",
-    "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+    "id": "auto-79ba6ee54a20",
+    "date": "2026-12-03",
+    "source": "The Verge",
+    "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "summary": "Recent AI discoveries could impact the security of cryptography, the NSA says. Recent AI discoveries could impact the security of cryptography, the NSA says. government” to transition to post-quantum cryptography.",
+    "sourceUrl": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-d56b770f5c7f",
+    "date": "2026-12-03",
+    "source": "The Verge",
+    "title": "The head of Zocdoc is preparing for a world without websites",
+    "summary": "You’re in — you’re all in. Well, there are more than you think. Are you compute-constrained?",
+    "sourceUrl": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
     "auto": true,
     "metiers": [
       "csm",
@@ -195,424 +603,6 @@
       "automation",
       "ethics",
       "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1892b127ca8e",
-    "date": "2026-12-02",
-    "source": "Hugging Face",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "summary": "Callers often use English product names and loanwords in otherwise non-English speech. Averaged across systems and languages, EVA-A pass@1 is 17 points below English and EVA-X pass@1 is 11 points below.",
-    "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d477ee79a8a9",
-    "date": "2026-12-02",
-    "source": "Hugging Face",
-    "title": "Voice Code Bench joins the Open ASR Leaderboard",
-    "summary": "Word Error Rate (WER) measures transcript similarity, treating every word as equal. The leaderboard reports Critical Token Entity Match alongside word error rate (WER), so you can see how often a transcript preserves the exact values a workflow depends on.",
-    "sourceUrl": "https://huggingface.co/blog/voice-code-bench",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-757b7357537d",
-    "date": "2026-12-02",
-    "source": "TechCrunch",
-    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "summary": "He also cited AI researchers who have left leading AI labs due to concerns about the future of AI, like former Google DeepMind scientists Jonathan Richard Schwarz and Alex Turner, as well as current AI business leaders like Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-4dbdfaaab6ef",
-    "date": "2026-12-02",
-    "source": "TechCrunch",
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "summary": "For the first week of November, Perplexity fended off a relentless AI-powered cyberattack, according to a detailed postmortem published by the company on Wednesday.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-63473067b999",
-    "date": "2026-12-02",
-    "source": "TechCrunch",
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "summary": "The moment you get into anything more complicated, you see these problems emerge. Once you’ve set up that process, can you fully automate software development? But you have the evidence.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-28c6317fa244",
-    "date": "2026-12-02",
-    "source": "TechCrunch",
-    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    "summary": "Huang acknowledged under oath that some Nvidia chips had been diverted to China, despite previously denying it. “Huang claims that NVIDIA considers national security in its decisions.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-757639fcc211",
-    "date": "2026-12-02",
-    "source": "TechCrunch",
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "summary": "Instagram says that it’s going to restrict the reach of realistic AI-generated content that isn’t properly labeled, making it ineligible for recommendations to new audiences.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-073df83ef782",
-    "date": "2026-12-02",
-    "source": "TechCrunch",
-    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "summary": "OpenAI said it is also bringing new features to Dots. OpenAI is also rolling out a new ChatGPT experience on mobile, which was under testing, with a new tab for Dots, and the ability to pin a function to the tab bar. OpenAI is also rolling out Dots to its business and premium plans.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-b8d920698c57",
-    "date": "2026-12-02",
-    "source": "TechCrunch",
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "summary": "Amazon Web Services and its close partner Anthropic announced Tuesday at the AWS re:Invent conference that enterprise customers will be able to run Claude in their own data centers for the first time. It provides a fully managed AWS AI system and supporting infrastructure that run in a customer’s own data center.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a05883d786b6",
-    "date": "2026-12-02",
-    "source": "TechCrunch",
-    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-    "summary": "Accenture and Jio said they would each commit $240 million to the new company, which will develop and test AI products within Reliance’s sprawling telecom, retail, and energy businesses before adapting them for other customers. technology company to partner with Reliance to build AI products.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-e053feff5b20",
-    "date": "2026-12-02",
-    "source": "TechCrunch",
-    "title": "Motional goes driverless in Las Vegas",
-    "summary": "And in Las Vegas, Motional faces competition. Motional robotaxis first joined the Uber app in March, but with a human driver behind the wheel. Uber riders in Las Vegas who request UberX, Uber Comfort, Uber Electric, or Uber Comfort Electric may be matched with a Motional Hyundai Ioniq 5 robotaxi at no additional cost.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-e16714a28978",
-    "date": "2026-12-02",
-    "source": "TechCrunch",
-    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "summary": "Citing internal research, he said Ora found that agents navigating websites designed for humans can consume 45 times as many tokens as those using websites optimized for agents.",
-    "sourceUrl": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1386aadd75d8",
-    "date": "2026-12-02",
-    "source": "The Verge",
-    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-    "summary": "A new ‘proactive video’ option allows Gemini 4 Live to analyze a live camera feed and alert users of any changes. A new ‘proactive video’ option allows Gemini 4 Live to analyze a live camera feed and alert users of any changes.",
-    "sourceUrl": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-    "auto": true,
-    "metiers": [
-      "marketing",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d34106b09ab5",
-    "date": "2026-12-02",
-    "source": "The Verge",
-    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "summary": "But can Meta detect unlabeled AI fakery well enough to actually remove it from your feed?﻿\nBut can Meta detect unlabeled AI fakery well enough to actually remove it from your feed?﻿\nMeta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven’t been clearly labeled.",
-    "sourceUrl": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-0497202c14d6",
-    "date": "2026-12-02",
-    "source": "The Verge",
-    "title": "OpenAI just dropped the cost of Dots by $80 a month",
-    "summary": "After first launching for ChatGPT Pro users, Dots are rolling out to subscribers for ChatGPT’s $20-per-month Plus tier. After first launching for ChatGPT Pro users, Dots are rolling out to subscribers for ChatGPT’s $20-per-month Plus tier.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-896da53bd66e",
-    "date": "2026-12-02",
-    "source": "The Verge",
-    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-    "summary": "Preferred Sources in Search and Follows in Discover are merging into a single ‘Favorites’ feature. Preferred Sources in Search and Follows in Discover are merging into a single ‘Favorites’ feature.",
-    "sourceUrl": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-75b36f5df335",
-    "date": "2026-12-02",
-    "source": "The Verge",
-    "title": "Will Congress hunt Jensen Huang for sport?",
-    "summary": "Meanwhile, Chinese companies with ties to Alice “No Relation” Huang — you remember her, she’s the maybe-spy who was the first Jensen Huang affair we heard about, an executive at Megaspeed — have reportedly gotten ahold of Nvidia server racks with restricted chips.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-574d73863e27",
-    "date": "2026-12-01",
-    "source": "OpenAI",
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "summary": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support.",
-    "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-8ce253a3f85c",
-    "date": "2026-12-01",
-    "source": "Hugging Face",
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "summary": "During training, these agents typically search the live web through commercial APIs. Simulation matched or outperformed live-web training at both 100 and 200 training updates. Realistic search environments matter.",
-    "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-9481c9bad7bc",
-    "date": "2026-12-01",
-    "source": "Hugging Face",
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "summary": "CUGA now outperforms a LangGraph ReAct agent using the same model across all four VAKRA capabilities. CUGA and the reference agent both use GPT-OSS-120B. All of the work is merged into cuga-agent and cuga-eval.",
-    "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data",
-      "nocode"
     ],
     "resources": []
   },
