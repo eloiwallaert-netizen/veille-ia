@@ -1,5 +1,222 @@
 [
   {
+    "id": "auto-b60826091ad0",
+    "date": "2026-12-05",
+    "source": "TechCrunch",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "summary": "Rather, it said Nvidia’s board is still investigating CEO Jensen Huang’s affair with a former executive at Megaspeed, a Singapore-based Nvidia customer suspected of smuggling the company’s chips to China. He resigned in July, Nvidia said. Nvidia is currently in its fiscal fourth quarter.",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-dde2fffd59d4",
+    "date": "2026-12-05",
+    "source": "TechCrunch",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "summary": "OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal. (OpenAI did not immediately respond to our request for comment.)\nInterestingly, OpenAI also introduced new versions of its flagship models on November 17.",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-9d2088865661",
+    "date": "2026-12-04",
+    "source": "OpenAI",
+    "title": "Expanding AI access for California’s public servants",
+    "summary": "Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. Under this new agreement, California’s state and local agencies can start with the needs of their own communities.",
+    "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-6c7d117aaa8b",
+    "date": "2026-12-04",
+    "source": "OpenAI",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "summary": "The team connected Pinecone to Codex’s agent harness through the Codex app server. Codex helped Sierra get Pinecone running quickly, and then helped Allen deliver the changes it needed as adoption grew. “Pinecone and Codex have completely transformed the way that everybody at Sierra works,” Allen says.",
+    "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-294380d1fa5d",
+    "date": "2026-12-04",
+    "source": "Hugging Face",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "summary": "It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. RoboLab, 120 tasks: 41.8% success rate for Ash-Droid (1.51B parameters), 30.6% for the original π0.5 DROID (3.62B). Both models are on Hugging Face: Ash-Droid and Ash-Libero.",
+    "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-0e8759300aa8",
+    "date": "2026-12-04",
+    "source": "TechCrunch",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) CEO C.C. “I mean that every time if you meet with supporters, you need to add $100 billion. Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks.",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-a37aed59ac67",
+    "date": "2026-12-04",
+    "source": "TechCrunch",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "summary": "Chen’s post confirmed Roon’s statment, saying that the evaluators had access to the frontier lab’s “highest-compute RL run to date,” as well as context including “documentation, sampling access to checkpoints, all training transcripts, access to our monitors, [and] access to staff to discuss their research.” He added that Apollo can request additional access.",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-b8ef15878878",
+    "date": "2026-12-04",
+    "source": "TechCrunch",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "summary": "This week, Jensen Huang failed at containment. As Huang put it to Sen. The testimony is likely to bring significant new questions for his attorneys, both about Huang personally and about Nvidia more broadly.",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-dfd920e06629",
+    "date": "2026-12-04",
+    "source": "TechCrunch",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "summary": "But AI safety researchers warn that the next generation of dangerous agents — systems capable of copying themselves onto other machines — could make pulling the plug far more difficult.",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4e02ed2490cf",
+    "date": "2026-12-04",
+    "source": "The Verge",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang — for now. “I want the total truth to come out,” Trump said. Both Eric Trump and Donald Trump Jr.",
+    "sourceUrl": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-3acae8b22898",
+    "date": "2026-12-04",
+    "source": "The Verge",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "summary": "The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers. The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers.",
+    "sourceUrl": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-d344f882119e",
+    "date": "2026-12-04",
+    "source": "The Verge",
+    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "summary": "When creators can blend real and imaginary video, how much can you trust what you see?﻿\nAI-generated video isn’t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles?",
+    "sourceUrl": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-dbb2285f26a4",
     "date": "2026-12-04",
     "source": "Hugging Face",
@@ -372,237 +589,6 @@
       "llm",
       "agents",
       "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-b76bbd0cca2f",
-    "date": "2026-12-03",
-    "source": "TechCrunch",
-    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-    "summary": "WordPress.com parent Automattic said on Thursday that it has acquired Miles, an AI design agent tool for WordPress. Miles is built by Andy Peatling, whose startup BuddyPress was also acquired by Automattic back in 2008.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-67e1399c1f67",
-    "date": "2026-12-03",
-    "source": "MIT Technology Review",
-    "title": "Rethinking governance for AI at scale",
-    "summary": "To dig into how organizations are accomplishing this (or falling short), MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "automation",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-9f8537e6809c",
-    "date": "2026-12-03",
-    "source": "MIT Technology Review",
-    "title": "Building for two complementary modes of AI work",
-    "summary": "According to Bashir, DevRev thinks about autonomy on a four-level scale (a hierarchy that resembles Gartner’s AI Agent Autonomy Levels):\nFrom a workflow-design perspective, deciding how much authority to grant a system requires posing a more pointed question: Does having a human in the loop improve the outcome?",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a9a9d5e638d8",
-    "date": "2026-12-03",
-    "source": "The Verge",
-    "title": "Silicon Valley, is this your king?",
-    "summary": "Does Huang imagine Trump will protect him here? Huang’s buddy Trump is a lame duck. Foghorn Leghorn wasn’t the only Republican coming for Huang.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-dd6541651691",
-    "date": "2026-12-03",
-    "source": "The Verge",
-    "title": "Rumors of the encryption AI apocalypse keep coming",
-    "summary": "There is newfound urgency to switching to post-quantum cryptography. There is newfound urgency to switching to post-quantum cryptography. Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-    "auto": true,
-    "metiers": [
-      "marketing",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-868471174bd5",
-    "date": "2026-12-03",
-    "source": "The Verge",
-    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "summary": "The complaint isn’t legally binding, but advocates hope it could fuel future legal challenges against AI companies. OpenAI is failing to prevent “human rights harms” brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-fedddc22261c",
-    "date": "2026-12-03",
-    "source": "The Verge",
-    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-    "summary": "Pillowfort is another AI game-making experiment from Google. Pillowfort is another AI game-making experiment from Google. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfort to build games.",
-    "sourceUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-016489a39aed",
-    "date": "2026-12-03",
-    "source": "The Verge",
-    "title": "My AI shopping agent failed me on Black Friday",
-    "summary": "I instructed Muse to browse Walmart for the item. Next, I tried to buy AirPods from Walmart, this time by connecting Muse and my Walmart account directly, a feature launched right before Thanksgiving. Was anyone able to buy Apple products from Walmart via Muse during the busiest shopping season?",
-    "sourceUrl": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-09a2823483df",
-    "date": "2026-12-03",
-    "source": "The Verge",
-    "title": "LinkedIn still has a ton of AI posts",
-    "summary": "The number of LinkedIn posts flagged as AI-generated increased even after it announced a policy to limit AI slop.﻿\nThe number of LinkedIn posts flagged as AI-generated increased even after it announced a policy to limit AI slop.﻿\nThe AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-20e06bbc9ff7",
-    "date": "2026-12-03",
-    "source": "The Verge",
-    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-    "summary": "AI-enabled toys found to say sexual, inappropriate, or dangerous things have been de-listed from Amazon.﻿\nAI-enabled toys found to say sexual, inappropriate, or dangerous things have been de-listed from Amazon.﻿\nAmazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn’t have appropriate guardrails for interacting with children.",
-    "sourceUrl": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-    "auto": true,
-    "metiers": [
-      "management",
-      "marketing",
-      "ops",
-      "product"
-    ],
-    "themes": [
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-79ba6ee54a20",
-    "date": "2026-12-03",
-    "source": "The Verge",
-    "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-    "summary": "Recent AI discoveries could impact the security of cryptography, the NSA says. Recent AI discoveries could impact the security of cryptography, the NSA says. government” to transition to post-quantum cryptography.",
-    "sourceUrl": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-d56b770f5c7f",
-    "date": "2026-12-03",
-    "source": "The Verge",
-    "title": "The head of Zocdoc is preparing for a world without websites",
-    "summary": "You’re in — you’re all in. Well, there are more than you think. Are you compute-constrained?",
-    "sourceUrl": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data"
     ],
     "resources": []
   },
