@@ -1,5 +1,112 @@
 [
   {
+    "id": "auto-819f28e69b8a",
+    "date": "2026-12-05",
+    "source": "OpenAI",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "The government referred to these discoveries in its December 2 announcement⁠(opens in a new window). We strongly support the government’s call⁠(opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses.",
+    "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-03ab832ce195",
+    "date": "2026-12-05",
+    "source": "TechCrunch",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.",
+    "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-ad0bab3d154f",
+    "date": "2026-12-05",
+    "source": "TechCrunch",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "summary": "YouTube said Friday that it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform. Instead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists.",
+    "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-8925283b2a21",
+    "date": "2026-12-05",
+    "source": "TechCrunch",
+    "title": "Jensen Huang does not recall",
+    "summary": "After Huang’s testimony on Tuesday, Committee Chairman Brian Mast (a Republican) criticized the embattled executive for “willful blindness” and said Huang repeatedly claimed ignorance when asked basic questions.",
+    "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f9c8f6bb2c9b",
+    "date": "2026-12-05",
+    "source": "The Verge",
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "summary": "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’\nPioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’\nPioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir’s holiday party.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-aa094c677227",
+    "date": "2026-12-05",
+    "source": "The Verge",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "summary": "Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography. Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-84099a80f39a",
+    "date": "2026-12-05",
+    "source": "The Verge",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "summary": "You teach these models very narrow concepts. You pivoted to world models. You just keep going round and round.",
+    "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-b60826091ad0",
     "date": "2026-12-05",
     "source": "TechCrunch",
@@ -450,145 +557,6 @@
       "agents",
       "automation",
       "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7f7949af0e25",
-    "date": "2026-12-03",
-    "source": "TechCrunch",
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "summary": "Index providers like SemiAnalysis, Silicon Data, and Ornn all show spot prices remaining fairly steady, despite some short-term effects from new regulations. Still, rental prices matter to Nvidia because they indicate how quickly cloud providers can pay back the lenders who financed the chips.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-03329e0b5db7",
-    "date": "2026-12-03",
-    "source": "TechCrunch",
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "summary": "“It is my belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China,” Huang said on Thursday. Specifically, Megaspeed reportedly bought $4.6 billion in Nvidia chips but was put on Nvidia’s “no sell” list in 2025.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1c806ea541cd",
-    "date": "2026-12-03",
-    "source": "TechCrunch",
-    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-    "summary": "Did you have a sexual affair with a senior employee at your company?” Senator John Kennedy (R-LA) asked Huang. “Yes, sir, I did,” Huang said. “You’re still employed.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-f87e4b793237",
-    "date": "2026-12-03",
-    "source": "TechCrunch",
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted Nvidia’s efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers on Thursday.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-6f8cabe9a17b",
-    "date": "2026-12-03",
-    "source": "TechCrunch",
-    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-    "summary": "Aikido Security, a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup. The latest investment quadruples Aikido’s valuation from $1 billion in January.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-01e04018a78a",
-    "date": "2026-12-03",
-    "source": "TechCrunch",
-    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-    "summary": "Huang lied about his affair with the suspected Chinese spy. Huang is not some bumbling fool. Huang to make billions of dollars selling chips to front companies for China, and let America’s security be damned.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-8bf746c01fd1",
-    "date": "2026-12-03",
-    "source": "TechCrunch",
-    "title": "Dew’s new web browser is an Arc alternative with AI agents",
-    "summary": "The Browser Company is shutting down the Arc browser later this month. Dew additionally features a command bar to navigate through the browser and perform searches. The browser advertises plenty of AI features, too.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation"
     ],
     "resources": []
   },
