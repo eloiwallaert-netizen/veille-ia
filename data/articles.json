@@ -1,5 +1,268 @@
 [
   {
+    "id": "auto-40bcf391c440",
+    "date": "2026-12-07",
+    "source": "Hugging Face",
+    "title": "Harness Adapters for All, Now!",
+    "summary": "Across the ~2.3k UltraTerminal Hard tasks, qualification so far covers 47.6% of tasks. The training dashboard shows the xhigh runs across ~1.1k UltraTerminal Hard tasks.",
+    "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-01fef3f40621",
+    "date": "2026-12-07",
+    "source": "TechCrunch",
+    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+    "summary": "The Tumbler Ridge litigation is one of several  lawsuits filed against OpenAI after ChatGPT users went on to harm themselves or others. OpenAI flagged and banned Van Rootselaar’s ChatGPT account in June 2025 after she described multiple scenarios involving gun violence, The Wall Street Journal reported at the time.",
+    "sourceUrl": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "genai-product",
+      "data",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f2ab25699fe3",
+    "date": "2026-12-07",
+    "source": "TechCrunch",
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "summary": "At that time, the two companies’ CEO, Musk, said the committees were meant to remove him from the discussions between the two companies’ boards. In a recent Tesla earnings call, Musk encouraged the idea of two companies operating as one unit.",
+    "sourceUrl": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "data",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-db6646c43b59",
+    "date": "2026-12-07",
+    "source": "TechCrunch",
+    "title": "Cohere updates its open-source transcription model, launches a nano version",
+    "summary": "On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version. The company released its first transcription model in March with support for 14 languages.",
+    "sourceUrl": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-713b61aeaf80",
+    "date": "2026-12-07",
+    "source": "TechCrunch",
+    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+    "summary": "One company well positioned to capitalize on the current moment of cyber anxiety is QIZ Security.",
+    "sourceUrl": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "data",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c3e2f9fc7676",
+    "date": "2026-12-07",
+    "source": "MIT Technology Review",
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "summary": "“It’s quite commercially sensitive to be talking about,” Pachocki said. Pachocki is especially concerned about the onset of recursive self-improvement, where existing models help create future versions of themselves. Pachocki claims to be optimistic.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-7afd87365305",
+    "date": "2026-12-07",
+    "source": "The Verge",
+    "title": "Welcome to the age of AI paranoia",
+    "summary": "Hollywood’s embrace of generative AI is making it harder for people to tell when the technology is actually being used.﻿\nHollywood’s embrace of generative AI is making it harder for people to tell when the technology is actually being used.﻿\nHollywood has increasingly embraced AI, but many people have made it clear that they won’t support entertainment that in any way uses machine-generated assets, which is probably why many studios aren’t open about when they use the technology.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f336363ab7e2",
+    "date": "2026-12-06",
+    "source": "TechCrunch",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "summary": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation. On its website, Anything is recommending that users migrate their apps to rival vibe-coding platform Replit.",
+    "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-1280a6591c24",
+    "date": "2026-12-06",
+    "source": "TechCrunch",
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "summary": "SNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezing all the biggest names into a single sketch. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold.",
+    "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-ab3860f6a0d5",
+    "date": "2026-12-06",
+    "source": "TechCrunch",
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "summary": "Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes.",
+    "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-e6b718ed3859",
+    "date": "2026-12-06",
+    "source": "TechCrunch",
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "summary": "In fact, he claimed that the company is “highly confident that if someone writes without AI [at all], we WILL score this text 100% human.” But Spero said there are other cases where Pangram scores may be less reliable.",
+    "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-de9e873ad996",
+    "date": "2026-12-06",
+    "source": "The Verge",
+    "title": "Apple could build an App Store for AI agents",
+    "summary": "Bloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’\nBloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’\nWe know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-59c6f2f7c7df",
+    "date": "2026-12-06",
+    "source": "The Verge",
+    "title": "YouTube is demonetizing AI music",
+    "summary": "Google is also launching an AI likeness detection tool for singing voices. Google is also launching an AI likeness detection tool for singing voices. YouTube is demonetizing AI-generated music across its platforms.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
     "id": "auto-819f28e69b8a",
     "date": "2026-12-05",
     "source": "OpenAI",
@@ -279,285 +542,6 @@
     "auto": true,
     "metiers": [],
     "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-3acae8b22898",
-    "date": "2026-12-04",
-    "source": "The Verge",
-    "title": "DoorDash systems were hacked using ‘automated AI tools’",
-    "summary": "The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers. The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers.",
-    "sourceUrl": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d344f882119e",
-    "date": "2026-12-04",
-    "source": "The Verge",
-    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "summary": "When creators can blend real and imaginary video, how much can you trust what you see?﻿\nAI-generated video isn’t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles?",
-    "sourceUrl": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-dbb2285f26a4",
-    "date": "2026-12-04",
-    "source": "Hugging Face",
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "summary": "Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face! We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints.",
-    "sourceUrl": "https://huggingface.co/blog/qwen4",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-8b6fa013cae6",
-    "date": "2026-12-04",
-    "source": "TechCrunch",
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "summary": "Senators questioned Huang on whether Nvidia had done enough to vet downstream customers. government determines that it is policy,” Huang said. For the first time, Huang directly confirmed his relationship with Alice Huang, former Megaspeed CEO.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-65c68bfa98c8",
-    "date": "2026-12-04",
-    "source": "TechCrunch",
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "summary": "Warren: …You’re under oath now, so tell me: Were NVIDIA’s chips in fact being diverted to China when you made these statements? Did you make those statements? Huang, I will remind you that you are under oath.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-ec02305e0a9f",
-    "date": "2026-12-03",
-    "source": "OpenAI",
-    "title": "How we measure alignment",
-    "summary": "Whether models fail to follow Model Spec principles. These evals help us understand model behavior in environments designed to elicit known misbehavior. Observations from training and deployment complement our static evals, providing evidence about model behavior across a wider range of tasks and environments.",
-    "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-cf4c73d79350",
-    "date": "2026-12-03",
-    "source": "OpenAI",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. NightFalcon workflow, from mapping application code to vulnerability reporting.",
-    "sourceUrl": "https://openai.com/business/customer-stories/intuit",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-66a22631f353",
-    "date": "2026-12-03",
-    "source": "OpenAI",
-    "title": "Pillsbury is rethinking access to its collective legal knowledge",
-    "summary": "Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients. “Make sure the clients really feel the results,” Benamram suggests. “The pace of change and the capabilities are really astonishing,” Benamram says.",
-    "sourceUrl": "https://openai.com/business/customer-stories/pillsbury",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-cc1f9018dde7",
-    "date": "2026-12-03",
-    "source": "Google AI Blog",
-    "title": "Introducing mid-conversation instructions in the Gemini API",
-    "summary": "You can send one system_input step per turn directly before user_input, containing text content, tool updates, or both. Only updating function tools via added_tools and removed_tools is currently supported and not MCP server tools.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-37e2b0d2c2bf",
-    "date": "2026-12-03",
-    "source": "Google AI Blog",
-    "title": "The latest AI news we announced in November 2026",
-    "summary": "It’s rolling out now through the Gemini API in Google AI Studio, Gemini for Google Workspace, and in the Gemini app and Google Antigravity for Google AI Pro and Ultra subscribers. Hand off everyday chores to Gemini. Pre-order our new intelligent eyewear with hands-free Gemini.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7269235ed2cd",
-    "date": "2026-12-03",
-    "source": "Google AI Blog",
-    "title": "3 Gemini holiday trends — and prompts to try",
-    "summary": "People are asking Gemini for gift ideas for the people on their list. Open the Gemini app to try these prompts yourself. English activity in the Gemini app from users with Gemini Apps Activity turned on (Oct.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-c794660dc50f",
-    "date": "2026-12-03",
-    "source": "Hugging Face",
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "summary": "Molmo 3’s mask decoder. Beyond 3D perception, Molmo 3 performs well on visual grounding tasks. Molmo 3 maintains nearly the same average performance as Molmo 2 across image and video question answering, tracking, and pointing benchmarks.",
-    "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7b3f4e64074c",
-    "date": "2026-12-03",
-    "source": "TechCrunch",
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "summary": "Jha expects these agents to account for a significant portion of Emergent’s future revenue. Emergent will not initially share revenue with Google under the partnership, Jha told TechCrunch. Meanwhile, another Indian vibe-coding startup, Rocket.new, told users last week it will shut down Dec.",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics"
-    ],
     "resources": []
   },
   {
