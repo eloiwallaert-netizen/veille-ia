@@ -1,5 +1,457 @@
 [
   {
+    "id": "auto-9d8294588bf0",
+    "date": "2026-12-08",
+    "source": "OpenAI",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "summary": "Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise.",
+    "sourceUrl": "https://openai.com/index/millennium-expands-openai-access",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-6beea8712156",
+    "date": "2026-12-08",
+    "source": "Google AI Blog",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "summary": "Starting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search.",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-2539737451c2",
+    "date": "2026-12-08",
+    "source": "Google AI Blog",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "summary": "Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights.",
+    "sourceUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-58b934a41ffd",
+    "date": "2026-12-08",
+    "source": "Hugging Face",
+    "title": "Post-quantum SSH on the Hub",
+    "summary": "You can optionally use post-quantum SSH keys on your account. You need a new key only if you still use DSA. Only SSH is affected.",
+    "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-ff8d7327501c",
+    "date": "2026-12-08",
+    "source": "TechCrunch",
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "summary": "The scheme allegedly began after Nvidia placed Megaspeed on a supplier hold in February 2025 and continued throughout the year. export law and is likely to intensify scrutiny of Jensen Huang’s affair with Megaspeed executive Alice Huang.",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product"
+    ],
+    "themes": [
+      "genai-product",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-2bf5ef28f4dd",
+    "date": "2026-12-08",
+    "source": "TechCrunch",
+    "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+    "summary": "Google on Tuesday released its latest image generation model, Nano Banana 3, which takes aim at the professional image editing market with the ability to break images down into layers. Nano Banana 3 is available via the Gemini app, Google Search, Google Antigravity, and Gemini Notebook.",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-e4b89381288c",
+    "date": "2026-12-08",
+    "source": "TechCrunch",
+    "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+    "summary": "The company still urges users to obtain consent from other people. “Today we are a consumer company. $69.99 a year gets you 1,200 minutes of transcription per month, and $149.99 a year gets you unlimited transcription.",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product"
+    ],
+    "themes": [
+      "genai-product",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-330596fd3a77",
+    "date": "2026-12-08",
+    "source": "TechCrunch",
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "summary": "The company’s agent, dubbed SuperNori, is designed to live in a shared Nori Family Hub in the home. With the Nori Family Hub, Long says, users could talk to the device to do things like organize chores and lists, or make meal plans.",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "data",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-dd2c7da6bb0e",
+    "date": "2026-12-08",
+    "source": "TechCrunch",
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "summary": "As it turns out, lawmakers pressed Nvidia’s own general counsel, Tim Teter, on why so much of the relevant information came from newspapers, per the recently released transcript of last week’s testimony.",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-0b5b3ee92d12",
+    "date": "2026-12-08",
+    "source": "TechCrunch",
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "summary": "Roblox says more than 1.3 million players have now used Build to create over 300,000 games. The company also said it wants to change how players create games using Build. It’s worth noting that Build is one of several AI-powered game-making tools to hit the market recently.",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-735d35294e09",
+    "date": "2026-12-08",
+    "source": "TechCrunch",
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "summary": "The New York Times filed a lawsuit against Elon Musk’s SpaceXAI on Monday evening, alleging that the Grok chatbot maker trained its AI on copyrighted works from the newspaper.",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-40fed6cb80fa",
+    "date": "2026-12-08",
+    "source": "TechCrunch",
+    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "summary": "So Bites is honestly a reimagination of online ordering and delivery in 2026 than what these delivery apps started back in 2012.”\nBites is reducing costs by connecting diners directly with restaurants through their existing websites and point-of-sale (POS) systems, while still allowing users to order from multiple restaurants in one place.",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-d225005933e1",
+    "date": "2026-12-08",
+    "source": "TechCrunch",
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "summary": "Inco says it has since improved on DFlash, and uses that base for its AI agents, which tune how Inco serves models to customers in real time. Inco, in fewer words, sells customers compute that’s tailored to their needs.",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "ethics",
+      "data",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-6ba31eae9ec8",
+    "date": "2026-12-08",
+    "source": "The Verge",
+    "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+    "summary": "Google’s upgrades to its AI image model help you make simple tweaks without an editor like Photoshop or Canva. Google’s upgrades to its AI image model help you make simple tweaks without an editor like Photoshop or Canva.",
+    "sourceUrl": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-168f06d52528",
+    "date": "2026-12-08",
+    "source": "The Verge",
+    "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+    "summary": "Nothing’s new product, called the Ear Note, is something much more elegant. Everything you record ends up in Nothing’s Essential app, which stores the audio, a transcription, and a summary of everything your headphones capture. Ultimately, the Essential app is the more important product for Nothing.",
+    "sourceUrl": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-1d57f0c6bde2",
+    "date": "2026-12-08",
+    "source": "The Verge",
+    "title": "The Verge’s 2026 in review",
+    "summary": "There’s lots of competition and great new options — if you’re rich.﻿\nThe backlash to Big Tech went offline in 2026 thanks to data centers and Flock cameras. There’s lots of competition and great new options — if you’re rich.﻿\nThe backlash to Big Tech went offline in 2026 thanks to data centers and Flock cameras.",
+    "sourceUrl": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f5057674b758",
+    "date": "2026-12-08",
+    "source": "The Verge",
+    "title": "New York Times sues SpaceX over Grok copyright infringement",
+    "summary": "The paper’s latest legal challenge against AI firms follows lawsuits against OpenAI, Microsoft, and Perplexity. The paper’s latest legal challenge against AI firms follows lawsuits against OpenAI, Microsoft, and Perplexity.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "auto": true,
+    "metiers": [
+      "management",
+      "marketing",
+      "ops",
+      "product"
+    ],
+    "themes": [
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-be4a6b22ba43",
+    "date": "2026-12-07",
+    "source": "Google AI Blog",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "summary": "Google’s new 5-Day AI Evaluation Intensive with Kaggle runs January 25 to 29, 2027, and registration is now open. We're teaming up with Kaggle to launch the 5-Day AI Evaluation Intensive, a free course running January 25 to 29, 2027. The 5-Day AI Evaluation Intensive runs January 25 to 29, 2027, at no cost.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-b9c85b8a1882",
+    "date": "2026-12-07",
+    "source": "TechCrunch",
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "summary": "Instinct CEO Noah Shinn announced the partnership online on Monday. “We’re partnering with @DoorDash, so your Instinct can order from restaurants, grocery stores, and retail shops, delivered to your door,” Shinn wrote. DoorDash said hackers used “AI tools to gain access” to information about its users.",
+    "sourceUrl": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-9b4ea3bd6d90",
+    "date": "2026-12-07",
+    "source": "TechCrunch",
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "summary": "DeepSeek was using Nvidia H800 chips to train its model, an export-approved version of the H100 chips with slower communication links. In other words, the unrestricted Mellanox technology appeared to allow Chinese labs to get around restrictions on Nvidia’s chip sales.",
+    "sourceUrl": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "ethics",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-9c635c989ec3",
+    "date": "2026-12-07",
+    "source": "TechCrunch",
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "summary": "As music-streaming platforms take a hard stance against AI-generated music, creation platform Suno is pushing for a distinction between songs generated entirely by AI and those created with some human involvement. Other music-streaming platforms are also taking a strong stance against AI-generated music.",
+    "sourceUrl": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "marketing",
+      "ops"
+    ],
+    "themes": [
+      "ethics",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-7c6e87c8ffeb",
+    "date": "2026-12-07",
+    "source": "MIT Technology Review",
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "summary": "Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-3f1b15fb070a",
+    "date": "2026-12-07",
+    "source": "The Verge",
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "summary": "Their ‘Interoperable Context’ plan includes adopting existing AI interoperability standards and developing new ones if necessary. Their ‘Interoperable Context’ plan includes adopting existing AI interoperability standards and developing new ones if necessary.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-40bcf391c440",
     "date": "2026-12-07",
     "source": "Hugging Face",
@@ -158,390 +610,6 @@
       "genai-product",
       "data"
     ],
-    "resources": []
-  },
-  {
-    "id": "auto-f336363ab7e2",
-    "date": "2026-12-06",
-    "source": "TechCrunch",
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "summary": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation. On its website, Anything is recommending that users migrate their apps to rival vibe-coding platform Replit.",
-    "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1280a6591c24",
-    "date": "2026-12-06",
-    "source": "TechCrunch",
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "summary": "SNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezing all the biggest names into a single sketch. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold.",
-    "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-ab3860f6a0d5",
-    "date": "2026-12-06",
-    "source": "TechCrunch",
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "summary": "Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes.",
-    "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-e6b718ed3859",
-    "date": "2026-12-06",
-    "source": "TechCrunch",
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "summary": "In fact, he claimed that the company is “highly confident that if someone writes without AI [at all], we WILL score this text 100% human.” But Spero said there are other cases where Pangram scores may be less reliable.",
-    "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-de9e873ad996",
-    "date": "2026-12-06",
-    "source": "The Verge",
-    "title": "Apple could build an App Store for AI agents",
-    "summary": "Bloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’\nBloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’\nWe know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-59c6f2f7c7df",
-    "date": "2026-12-06",
-    "source": "The Verge",
-    "title": "YouTube is demonetizing AI music",
-    "summary": "Google is also launching an AI likeness detection tool for singing voices. Google is also launching an AI likeness detection tool for singing voices. YouTube is demonetizing AI-generated music across its platforms.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-819f28e69b8a",
-    "date": "2026-12-05",
-    "source": "OpenAI",
-    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "summary": "The government referred to these discoveries in its December 2 announcement⁠(opens in a new window). We strongly support the government’s call⁠(opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses.",
-    "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-03ab832ce195",
-    "date": "2026-12-05",
-    "source": "TechCrunch",
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "summary": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.",
-    "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-ad0bab3d154f",
-    "date": "2026-12-05",
-    "source": "TechCrunch",
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "summary": "YouTube said Friday that it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform. Instead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists.",
-    "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-8925283b2a21",
-    "date": "2026-12-05",
-    "source": "TechCrunch",
-    "title": "Jensen Huang does not recall",
-    "summary": "After Huang’s testimony on Tuesday, Committee Chairman Brian Mast (a Republican) criticized the embattled executive for “willful blindness” and said Huang repeatedly claimed ignorance when asked basic questions.",
-    "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-f9c8f6bb2c9b",
-    "date": "2026-12-05",
-    "source": "The Verge",
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "summary": "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’\nPioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’\nPioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir’s holiday party.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-aa094c677227",
-    "date": "2026-12-05",
-    "source": "The Verge",
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "summary": "Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography. Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-84099a80f39a",
-    "date": "2026-12-05",
-    "source": "The Verge",
-    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "summary": "You teach these models very narrow concepts. You pivoted to world models. You just keep going round and round.",
-    "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-b60826091ad0",
-    "date": "2026-12-05",
-    "source": "TechCrunch",
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "summary": "Rather, it said Nvidia’s board is still investigating CEO Jensen Huang’s affair with a former executive at Megaspeed, a Singapore-based Nvidia customer suspected of smuggling the company’s chips to China. He resigned in July, Nvidia said. Nvidia is currently in its fiscal fourth quarter.",
-    "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-dde2fffd59d4",
-    "date": "2026-12-05",
-    "source": "TechCrunch",
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "summary": "OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal. (OpenAI did not immediately respond to our request for comment.)\nInterestingly, OpenAI also introduced new versions of its flagship models on November 17.",
-    "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-9d2088865661",
-    "date": "2026-12-04",
-    "source": "OpenAI",
-    "title": "Expanding AI access for California’s public servants",
-    "summary": "Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. Under this new agreement, California’s state and local agencies can start with the needs of their own communities.",
-    "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-6c7d117aaa8b",
-    "date": "2026-12-04",
-    "source": "OpenAI",
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "summary": "The team connected Pinecone to Codex’s agent harness through the Codex app server. Codex helped Sierra get Pinecone running quickly, and then helped Allen deliver the changes it needed as adoption grew. “Pinecone and Codex have completely transformed the way that everybody at Sierra works,” Allen says.",
-    "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-294380d1fa5d",
-    "date": "2026-12-04",
-    "source": "Hugging Face",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "summary": "It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. RoboLab, 120 tasks: 41.8% success rate for Ash-Droid (1.51B parameters), 30.6% for the original π0.5 DROID (3.62B). Both models are on Hugging Face: Ash-Droid and Ash-Libero.",
-    "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-0e8759300aa8",
-    "date": "2026-12-04",
-    "source": "TechCrunch",
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) CEO C.C. “I mean that every time if you meet with supporters, you need to add $100 billion. Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks.",
-    "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-a37aed59ac67",
-    "date": "2026-12-04",
-    "source": "TechCrunch",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "summary": "Chen’s post confirmed Roon’s statment, saying that the evaluators had access to the frontier lab’s “highest-compute RL run to date,” as well as context including “documentation, sampling access to checkpoints, all training transcripts, access to our monitors, [and] access to staff to discuss their research.” He added that Apollo can request additional access.",
-    "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-b8ef15878878",
-    "date": "2026-12-04",
-    "source": "TechCrunch",
-    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "summary": "This week, Jensen Huang failed at containment. As Huang put it to Sen. The testimony is likely to bring significant new questions for his attorneys, both about Huang personally and about Nvidia more broadly.",
-    "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-dfd920e06629",
-    "date": "2026-12-04",
-    "source": "TechCrunch",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "summary": "But AI safety researchers warn that the next generation of dangerous agents — systems capable of copying themselves onto other machines — could make pulling the plug far more difficult.",
-    "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-4e02ed2490cf",
-    "date": "2026-12-04",
-    "source": "The Verge",
-    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang — for now. “I want the total truth to come out,” Trump said. Both Eric Trump and Donald Trump Jr.",
-    "sourceUrl": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
     "resources": []
   },
   {
