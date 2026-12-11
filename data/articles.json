@@ -1,5 +1,383 @@
 [
   {
+    "id": "auto-a0beaac744c1",
+    "date": "2026-12-11",
+    "source": "OpenAI",
+    "title": "Introducing GPT‑6.3 Astra",
+    "summary": "GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. GPT-6.3 Astra is a big step up from GPT-6.2 Astra. GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations.",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-e9e709dd7903",
+    "date": "2026-12-11",
+    "source": "OpenAI",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "summary": "Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity.",
+    "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-51f2b3cffcab",
+    "date": "2026-12-11",
+    "source": "Hugging Face",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "summary": "Serial solo gives one agent the entire budget. After one generation, a solo agent scored the same. Each agent had its own context.",
+    "sourceUrl": "https://huggingface.co/blog/training-swarms-part-2",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-347d71f1c41d",
+    "date": "2026-12-11",
+    "source": "Hugging Face",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "summary": "The figures of a copy of public NOAA data (30.2 TiB, 756,592 files, 17 min). So the planner decides the number of copiers while the copy runs:\nA copy of NOAA data: 839,981 files, 32.8 TiB. Common Crawl uses hf-s3ream to copy its recent crawls there: one crawl each month, of about half a million files.",
+    "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-258b5fbced17",
+    "date": "2026-12-11",
+    "source": "TechCrunch",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "summary": "The city’s mayor says the wall is meant to reduce noise, though the company has routinely tried to dismiss neighbors’ complaints about it. Musselwhite has been fielding complaints about the noise for a while now. Chronic noise pollution can have myriad health effects.",
+    "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "data",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-cae27a30d7f7",
+    "date": "2026-12-11",
+    "source": "TechCrunch",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "summary": "Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation on the back of a pivot from industrial heat to data center cooling.",
+    "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-2d350c2846b7",
+    "date": "2026-12-11",
+    "source": "TechCrunch",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "summary": "The problem is that many of the top researchers wouldn’t qualify for security clearance. citizens can’t obtain a standard security clearance.",
+    "sourceUrl": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4733519b2d25",
+    "date": "2026-12-11",
+    "source": "TechCrunch",
+    "title": "Jensen Huang had another bad day in Congress",
+    "summary": "lawmakers once again, this time in a classified hearing with the House Intelligence Committee. Pat Fallon (R-Texas) told reporters. Lawmakers still have questions for Nvidia CEO Jensen Huang, who faced hours of questioning from the House Intelligence Committee in a classified hearing on Thursday.",
+    "sourceUrl": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-63f70c8cec8d",
+    "date": "2026-12-11",
+    "source": "TechCrunch",
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "summary": "Noah Shinn, CEO of the AI startup Instinct, said the company’s personal agent will be removed from WhatsApp on December 14, except in some places like Europe, Brazil, and Turkey, where regulators have acted to stop Meta from shutting rival AI assistants out of the app.",
+    "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-55e4423f9010",
+    "date": "2026-12-11",
+    "source": "TechCrunch",
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "summary": "So much for Jensen Huang’s comeback. Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on November 23. President Trump pushed Nvidia to restore Huang to power and readily claimed credit for the market’s celebration.",
+    "sourceUrl": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-b6eb3b962eac",
+    "date": "2026-12-11",
+    "source": "MIT Technology Review",
+    "title": "Why dim software factories are the way forward",
+    "summary": "Many business leaders I talk to still require a human to review every line of code, and some regulations mandate it. Toyota’s factory floor had another practice that carries over: anyone could stop the line. As the agent works, checks verify it stays within those limits, and any failed check can stop the line.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-b981da76d36a",
+    "date": "2026-12-11",
+    "source": "The Verge",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Meanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-34b91454b0bc",
+    "date": "2026-12-11",
+    "source": "The Verge",
+    "title": "The minimalist phones are starting to figure it out",
+    "summary": "We want this to look and feel like Light Phone.”\nYou can use the Light SDK to make and run an app on your phone and only your phone. “You bought the phone,” says cofounder Kaiwei Tang. (Overall phone usage?",
+    "sourceUrl": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-2e75e39e5d59",
+    "date": "2026-12-11",
+    "source": "The Verge",
+    "title": "Meta’s Muse Charm is a little too cute",
+    "summary": "Once you’ve done that, you might as well just look at your phone. Best I can tell, the Charm is just meant to reinforce Muse’s presence in your life as a cute little guy to help you talk through things. Even if you’re a Muse power user, I think you should save yourself $300 and just keep using the app.",
+    "sourceUrl": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-54204154201b",
+    "date": "2026-12-11",
+    "source": "The Verge",
+    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "summary": "“Jensen Huang lied to the American people”\nHuang is likely to remain an early target of Warren’s AI crackdown.",
+    "sourceUrl": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c5732a93a8de",
+    "date": "2026-12-11",
+    "source": "The Verge",
+    "title": "After outcry, Chamberlain decides it doesn’t own your data",
+    "summary": "“You can turn off video search, event descriptions, and other Video AI Processing Features at any time,” reads another. Will Chamberlain train non-video AI without asking first? We’ve asked Chamberlain.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-fdcb2aed703a",
+    "date": "2026-12-10",
+    "source": "The Verge",
+    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "summary": "With HomeView Software Version 27.3, you can talk with third-party AI chatbots and listen to ‘soothing’ sounds with the Soundscapes app. With HomeView Software Version 27.3, you can talk with third-party AI chatbots and listen to ‘soothing’ sounds with the Soundscapes app.",
+    "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-6038bf24f14a",
     "date": "2026-12-10",
     "source": "OpenAI",
@@ -229,421 +607,6 @@
       "llm",
       "agents",
       "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-3b535143f8aa",
-    "date": "2026-12-10",
-    "source": "Hugging Face",
-    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "summary": "This report assesses manipulation risk through nineteen benchmarks covering ten scenarios:\nAt the time of writing, the Evaluation Cards collection includes sixteen benchmarks from the initial release, run in Inspect AI. One MASK sample for Gemini 3.8 Flash.",
-    "sourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7c0c07d53168",
-    "date": "2026-12-10",
-    "source": "TechCrunch",
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "summary": "“A cloud provider cannot resell systems it does not own,” Huang said. I did not protect them the way the leader of a company like Nvidia must,” Huang said. legislators still have questions about how much Huang knew about chip diversion, and if he revealed any sensitive information to Alice Huang.",
-    "sourceUrl": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-8163b3f10519",
-    "date": "2026-12-10",
-    "source": "TechCrunch",
-    "title": "Google engineer resigns over ‘reckless pace of AI development’",
-    "summary": "Jeff Klinger, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns.",
-    "sourceUrl": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product",
-      "data",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-b4e87c7f7e28",
-    "date": "2026-12-10",
-    "source": "TechCrunch",
-    "title": "Gemini in Chrome can now automatically apply saved AI skills",
-    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions. “The next time you ask Gemini in Chrome to draft an email, it will use that skill to make the draft sound like you without you needing to ask.",
-    "sourceUrl": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-b8e631073d92",
-    "date": "2026-12-10",
-    "source": "TechCrunch",
-    "title": "Instinct brings its AI agent to Google Messages with RCS support",
-    "summary": "The AI agent already worked through Apple’s iMessage, WhatsApp, SMS, Telegram, and email, but now the company has partnered with Google to bring Instinct to Android’s native messaging app, Google Messages, where it will support RCS.",
-    "sourceUrl": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d484fb054af4",
-    "date": "2026-12-10",
-    "source": "TechCrunch",
-    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-    "summary": "Meta announced on Thursday that Muse is gaining new integrations with more business tools, including Adobe and HubSpot. The tech giant said it will also begin testing Muse in eligible Meta One professional subscription plans to give users more Muse usage and access to additional features.",
-    "sourceUrl": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-631b2c99e876",
-    "date": "2026-12-10",
-    "source": "TechCrunch",
-    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-    "summary": "“So we really focused from day one on making email this calming space that you actually enjoy spending time in. And it can summarize long email threads to get you up to speed on what was discussed while you were away.",
-    "sourceUrl": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-e988c2266d7e",
-    "date": "2026-12-10",
-    "source": "TechCrunch",
-    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "summary": "Nscale is putting its 8-gigawatt data center in West Virginia on ice as it struggles to secure financing for the facility. The halt comes as Nvidia rethinks its data center financing strategy. Nvidia’s financing spree has extended beyond data centers, too.",
-    "sourceUrl": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-29a981084ba6",
-    "date": "2026-12-10",
-    "source": "TechCrunch",
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "summary": "Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. Conduct’s customers include Rio Tinto, DHL, Daimler Truck, and Continental.",
-    "sourceUrl": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-df4c6874f536",
-    "date": "2026-12-10",
-    "source": "TechCrunch",
-    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "summary": "Nothing released its first phone over four years ago. Pei thinks surviving the smartphone market has helped the company explore new categories. Relatedly, at the company’s Nothing Phone (3) launch last year, Pei said Nothing had the supply chain relationships it needed to focus on growth.",
-    "sourceUrl": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1a0feb354722",
-    "date": "2026-12-10",
-    "source": "TechCrunch",
-    "title": "Nvidia just issued a slew of new warnings about problems with its business",
-    "summary": "Nvidia’s products take a long time to manufacture. Nvidia generated 37% of its revenue for this quarter from international sales, it said. Nvidia took a $0.4 billion charge (loss) for the excess H200 inventory.",
-    "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-2428f0133924",
-    "date": "2026-12-10",
-    "source": "The Verge",
-    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-    "summary": "Nvidia will also limit access to its new Vera Rubin chips. Nvidia will also limit access to its new Vera Rubin chips. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling.",
-    "sourceUrl": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d02666a7309a",
-    "date": "2026-12-10",
-    "source": "The Verge",
-    "title": "Google’s new Gemini transcription models are built right into the app",
-    "summary": "Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours. Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours. The launch of these transcription-focused “Gemini Audio” models follows Google’s announcement of two Gemini 4 audio models last week.",
-    "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-59b6da046898",
-    "date": "2026-12-10",
-    "source": "The Verge",
-    "title": "Cryptography for normies",
-    "summary": "Those include RSA and elliptic curve cryptography. In elliptic curve cryptography, each level matches a curve. P-384 gives 192-bit strength, and P-521 (not 512) uses 521-bit keys and gives 256-bit strength.",
-    "sourceUrl": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-    "auto": true,
-    "metiers": [
-      "management",
-      "marketing",
-      "ops",
-      "product"
-    ],
-    "themes": [
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-f85277cb2d32",
-    "date": "2026-12-10",
-    "source": "The Verge",
-    "title": "Meet the man who designed Anthropic’s wild corporate structure",
-    "summary": "You can sign up here. Why do you think that is? You make the bombers.",
-    "sourceUrl": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-85003d960b91",
-    "date": "2026-12-10",
-    "source": "The Verge",
-    "title": "I wore Google’s trendy new AI glasses for a week",
-    "summary": "Android XR glasses are debuting with a few different looks. Meta’s glasses have no issue pairing multiple glasses in a single app. The race to win the smart glasses race is far from over.",
-    "sourceUrl": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-550e879ddd76",
-    "date": "2026-12-09",
-    "source": "OpenAI",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "summary": "The new protections can also help reduce requests for help with violence. Effective violence prevention requires understanding the complex pathways to violence and how to intervene. Our approach to violence prevention combines model training, safeguards built into ChatGPT, and account enforcements.",
-    "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "automation",
-      "ethics",
       "data"
     ],
     "resources": []
