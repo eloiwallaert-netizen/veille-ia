@@ -1,5 +1,76 @@
 [
   {
+    "id": "auto-602f3ea3b04b",
+    "date": "2026-12-13",
+    "source": "TechCrunch",
+    "title": "Claude users’ biggest request is AI safety",
+    "summary": "However, the self-reported benefits seemed much narrower among software and IT professionals, where only 5% more respondents said they’d benefited — and among self-employed software and IT professionals, the negative responses outweighed the positive by 3%.",
+    "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-392619e752cb",
+    "date": "2026-12-13",
+    "source": "TechCrunch",
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "summary": "This genre of videos and music — “Viking slop” — is a recent iteration of AI-generated memes circulating online. Gabriele told TechCrunch. As these Viking slop songs circulate TikTok, another trend has persisted that often misinforms viewers about actual history: the AI-generated POV (point-of-view) video.",
+    "sourceUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4d64bf9561c2",
+    "date": "2026-12-13",
+    "source": "TechCrunch",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "summary": "Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: Old-school video games like Tetris, Space Invaders, and Frogger.",
+    "sourceUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "data"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-1092c7a737a3",
     "date": "2026-12-12",
     "source": "TechCrunch",
@@ -584,51 +655,6 @@
       "genai-product",
       "data"
     ],
-    "resources": []
-  },
-  {
-    "id": "auto-6038bf24f14a",
-    "date": "2026-12-10",
-    "source": "OpenAI",
-    "title": "Investing in San Francisco",
-    "summary": "Our commitment supports the SF Housing Catalyst Fund initiative, led by the Housing Accelerator Fund (HAF) with the City’s support. Housing projects across San Francisco have approvals but, in some cases, have stalled because of high construction and financing costs.",
-    "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-26704865ba4f",
-    "date": "2026-12-10",
-    "source": "OpenAI",
-    "title": "Honoring human rights defenders",
-    "summary": "Human rights are foundational to this mission, and this Human Rights Day, we’re recognizing the work of human rights defenders. Human rights defenders⁠(opens in a new window) are people who work peacefully, alone or with others, to protect and advance human rights.",
-    "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-869e6acd58c4",
-    "date": "2026-12-10",
-    "source": "OpenAI",
-    "title": "Additional privacy information for Australian users",
-    "summary": "We have provided the following information to give our Australian users transparency about our management of their personal information in accordance with Australian privacy law.",
-    "sourceUrl": "https://openai.com/policies/au-privacy-information",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
     "resources": []
   },
   {
