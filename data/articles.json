@@ -1,27 +1,57 @@
 [
   {
-    "id": "auto-596894ac2d3e",
-    "date": "2026-12-14",
+    "id": "auto-3234257a61f6",
+    "date": "2026-12-15",
     "source": "OpenAI",
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "summary": "Building on last year’s collaboration, OpenAI and NORAD have brought together three holiday activities in a new experience within ChatGPT.",
-    "sourceUrl": "https://openai.com/index/norad-tracks-santa-2026",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-250fe17bbcbb",
-    "date": "2026-12-14",
-    "source": "OpenAI",
-    "title": "Meet Skydive",
-    "summary": "You can access Skydive through the ChatGPT desktop app for macOS. You make the creative decisions while Skydive handles the execution. Skydive is made to work alongside you.",
-    "sourceUrl": "https://openai.com/index/meet-skydive",
+    "title": "The judgement bubble",
+    "summary": "Your advisor can hear what you hear and see what you see. Would you be a good puppet? You hear a joke only after you see the smile.",
+    "sourceUrl": "https://openai.com/index/the-judgement-bubble",
     "auto": true,
     "metiers": [
       "csm",
       "management",
+      "ops",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4474ad40f155",
+    "date": "2026-12-15",
+    "source": "OpenAI",
+    "title": "Dynamic Weird Machine Programming",
+    "summary": "Driving a live heap corruption exploit with a reasoning model. In other words, skilled exploit writers used to work out the exploit and then run it. Exploit writers already use LLMs to find vulnerabilities and develop exploits.",
+    "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-6276ecf02783",
+    "date": "2026-12-15",
+    "source": "OpenAI",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "summary": "September 2025 to November 2026 (1× = typical firms in September 2025)\nSeptember 2025 typical firm across all eligible firms = 1×\nNov 2026 · 8.1× gap · Frontier firms 19.9× · Typical firms 2.5×\nEach month, we rank eligible firms by output tokens per active user (1× = typical firms in September 2025).",
+    "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
       "ops",
       "product",
       "sales",
@@ -30,21 +60,22 @@
     "themes": [
       "agents",
       "automation",
-      "ethics"
+      "ethics",
+      "genai-product",
+      "data"
     ],
     "resources": []
   },
   {
-    "id": "auto-763f7b94f118",
-    "date": "2026-12-14",
+    "id": "auto-b998739adf02",
+    "date": "2026-12-15",
     "source": "OpenAI",
-    "title": "Preserving human understanding in the age of superintelligence",
-    "summary": "AI research, in particular, demands a higher standard of understanding to preserve meaningful human oversight. Whose understanding is needed? Tools for research oversight.",
-    "sourceUrl": "https://openai.com/index/preserving-human-understanding",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review. Meesho built mReview with GPT‑6.1 Sol⁠ and the Codex SDK⁠(opens in a new window) to catch those problems while developers are still working on a change.",
+    "sourceUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
     "auto": true,
     "metiers": [
       "csm",
-      "management",
       "ops",
       "product",
       "sales",
@@ -52,63 +83,115 @@
     ],
     "themes": [
       "agents",
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-6b47347d51fb",
-    "date": "2026-12-14",
-    "source": "OpenAI",
-    "title": "Is insurance the answer?",
-    "summary": "The central challenge with insurance as a mechanism of frontier AI governance is that no such insurance product currently exists. Insurance is not the answer to every question in frontier AI governance.",
-    "sourceUrl": "https://openai.com/index/is-insurance-the-answer",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-9c6dcac455d4",
-    "date": "2026-12-14",
-    "source": "OpenAI",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "summary": "At CodeRabbit, Isabella takes her designs all the way to customers with Codex⁠. Codex generated drafts she could review and refine. Codex helped her create and implement the animation, and CodeRabbit helped review the changes.",
-    "sourceUrl": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "sales",
-      "tech"
-    ],
-    "themes": [
       "automation"
     ],
     "resources": []
   },
   {
-    "id": "auto-91f25bb73689",
-    "date": "2026-12-14",
+    "id": "auto-cfa097ca476c",
+    "date": "2026-12-15",
+    "source": "Google AI Blog",
+    "title": "A more helpful creative agent in Google Flow",
+    "summary": "Early access begins today for eligible Google AI Ultra subscribers on desktop web at flow.google.com. Today, we're introducing a redesigned, more powerful agent in Google Flow in early access for Google AI Ultra subscribers. Early access rolling out to eligible Google AI Ultra subscribers on desktop web (18+).",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4655025a1918",
+    "date": "2026-12-15",
+    "source": "Google AI Blog",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "summary": "We're sharing new case studies showing how scientists use Gemini models in Google Antigravity across quantum physics, enzyme engineering, and simulation software. B, Partnering with Gemini across all three approaches. Explore scientific workflows in Google Antigravity.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-a4534d543522",
+    "date": "2026-12-15",
+    "source": "Google AI Blog",
+    "title": "How scientists really use AI, according to new data",
+    "summary": "Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over 22,000 specialized AI models and tools, and surveyed more than 1,600 scientists.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-77ed80f7ef22",
+    "date": "2026-12-15",
+    "source": "Google AI Blog",
+    "title": "3 things we learned from 60 million AI interactions",
+    "summary": "AI & Economy Research Program Co-Lead, Chief Economist’s Office\nAI & Economy Research Program Co-Lead, Technology & Society\nWe released new findings from our ATLAS 2.0 report, analyzing 60 million global AI interactions to understand how people use tools like Gemini.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-0eed3d618a97",
+    "date": "2026-12-15",
     "source": "Hugging Face",
-    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-    "summary": "ProgInf trains a model to bring model calls, generated checks, and local repair together in a complete program for each request. The Program Generator compiles a request into a program with model calls and checks. The program attaches both requirements to the same model call.",
-    "sourceUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "summary": "NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model (TFM) encoder to make predictions on tabular data. Kumo-Labs TLP answers precisely this question. Finally, we compare runtimes of Kumo-Labs TLP vs.",
+    "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
     "auto": true,
     "metiers": [
       "csm",
-      "management",
       "ops",
       "product",
       "sales",
@@ -117,42 +200,44 @@
     "themes": [
       "llm",
       "agents",
+      "automation",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-ba2aeecae33d",
+    "date": "2026-12-15",
+    "source": "Hugging Face",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "summary": "We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. Ash-Droid learned its skills on a Franka arm. This post shows two tasks on one arm and one desk.",
+    "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
       "ethics",
       "data"
     ],
     "resources": []
   },
   {
-    "id": "auto-84ba1eb00f30",
-    "date": "2026-12-14",
-    "source": "TechCrunch",
-    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-    "summary": "In a LinkedIn post Monday morning, Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. It’s still big news for Perplexity, which previously raised $200 million at a $20 billion valuation in September 2025.",
-    "sourceUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-dd0a1ccf9ed9",
-    "date": "2026-12-14",
-    "source": "TechCrunch",
-    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "summary": "OpenAI says this new feature works seventeen times faster than its existing Voice offering. Skydive doesn’t come cheap.",
-    "sourceUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "id": "auto-7b1a45eb0a6a",
+    "date": "2026-12-15",
+    "source": "Hugging Face",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "summary": "Data-efficient continued training. Generalizing across model architectures. Controlled missingness diagnosis across 138 synthetic configurations.",
+    "sourceUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
     "auto": true,
     "metiers": [
       "csm",
       "management",
-      "marketing",
       "ops",
       "product",
       "sales",
@@ -160,167 +245,19 @@
     ],
     "themes": [
       "llm",
-      "agents",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-91f91bd975c7",
-    "date": "2026-12-14",
-    "source": "TechCrunch",
-    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "summary": "Apple’s latest software release brings new Siri AI features to its devices, but it doesn’t include the audio intelligence tools Siri Recap and Live Rewind. The features allow users to record and transcribe live audio with the help of their Apple Watch. The 27.3 software update is rolling out today to Apple’s devices.",
-    "sourceUrl": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-5194aaaa867e",
-    "date": "2026-12-14",
-    "source": "TechCrunch",
-    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "summary": "The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond. Kara’s approach is simpler: Instead of rebuilding the whole data center, swap out the copper wrapped around the chip for diamond.",
-    "sourceUrl": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-9c625edf745d",
-    "date": "2026-12-14",
-    "source": "TechCrunch",
-    "title": "Google’s new Gemini agent takes on Muse and Instinct",
-    "summary": "The company also announced it was adding new capabilities to its real-time conversation feature, Gemini Live. Gemini agent will live in a new “Agent” tab, and like Gemini in Chrome, it will connect to other Google apps like Calendar, Gmail, and Drive.",
-    "sourceUrl": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-f87c9385f8d3",
-    "date": "2026-12-14",
-    "source": "MIT Technology Review",
-    "title": "The AI clone economy",
-    "summary": "If you hate what these companies are selling, it might be because you think there’s something about each of us that an AI model could never hope to capture.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
       "automation",
       "ethics",
-      "genai-product"
+      "data"
     ],
     "resources": []
   },
   {
-    "id": "auto-8dac99fb3516",
-    "date": "2026-12-14",
-    "source": "MIT Technology Review",
-    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-    "summary": "Brox and other such startups are not only focused on doctors. With about 400 dermatologist clones, Brox has one for every 12 dermatologists it’s targeting. Brocklebank says there are about 2,500 such doctors in the US, 42 of whom have created clones with the company.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a88f38f77d6d",
-    "date": "2026-12-14",
-    "source": "The Verge",
-    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-    "summary": "ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing. Unlike ChatGPT’s previous computer-controlling feature, Skydive can point out details using text, drawings and annotations that appear as overlays on your screen.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-6766033d8d60",
-    "date": "2026-12-14",
-    "source": "The Verge",
-    "title": "Apple’s iOS 27.3 update expands Siri AI",
-    "summary": "Siri‌ can now perform more tasks in Apple own apps. Siri‌ can now perform more tasks in Apple own apps. The iPhone Duo now has more than 500,000 optimized apps, Apple says.",
-    "sourceUrl": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-568ba423a4c2",
-    "date": "2026-12-14",
-    "source": "The Verge",
-    "title": "Apple is delaying Siri Recap and Live Rewind",
-    "summary": "The features were originally supposed to arrive this year. Apple is delaying Siri Recap and Live Rewind, two features that would’ve let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.",
-    "sourceUrl": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+    "id": "auto-1c1029e3ac6a",
+    "date": "2026-12-15",
+    "source": "Hugging Face",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "summary": "Diffusers.js needs a browser with WebGPU. It makes a 1024×1024 image in 4 steps. Diffusers.js ran on Dawn, Chrome's WebGPU implementation.",
+    "sourceUrl": "https://huggingface.co/blog/diffusersjs",
     "auto": true,
     "metiers": [
       "csm",
@@ -333,44 +270,57 @@
     "resources": []
   },
   {
-    "id": "auto-ae77276cff23",
-    "date": "2026-12-14",
-    "source": "The Verge",
-    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-    "summary": "Here’s what Ternus had to say about AI at Apple, and how Apple’s handling the risks associated with AI.",
-    "sourceUrl": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-beb531d9ede5",
-    "date": "2026-12-14",
-    "source": "The Verge",
-    "title": "Gemini AI is getting a Muse-like agentic makeover",
-    "summary": "The updated Gemini agent now lets you chat in one continuous conversation and has a charming icon at the top. The updated Gemini agent now lets you chat in one continuous conversation and has a charming icon at the top.",
-    "sourceUrl": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "id": "auto-a914997cff1f",
+    "date": "2026-12-15",
+    "source": "Hugging Face",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "summary": "Each model reads in its default voice. In Phonon 4.5M 9 voices, the 9 voices are embedded in the weights. For the other models, use hf://gradium/phonon-6.8m-en or hf://gradium/phonon-4.5m-en-9voices.",
+    "sourceUrl": "https://huggingface.co/blog/phonon-small",
     "auto": true,
     "metiers": [
       "csm",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-244b9197c2f1",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "summary": "“Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment,” the filing explained. Allstate didn’t file anything with the SEC until now and, despite its promised payouts, still says the impacts are immaterial.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
       "product",
       "sales",
       "tech"
     ],
     "themes": [
-      "llm",
-      "agents"
+      "agents",
+      "ethics",
+      "data"
     ],
     "resources": []
   },
   {
-    "id": "auto-841bfb967b9d",
-    "date": "2026-12-14",
-    "source": "The Verge",
-    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-    "summary": "AI companies are pointing to a court decision saying scan-and-destroy qualifies as fair use of print books.﻿\nAI companies are pointing to a court decision saying scan-and-destroy qualifies as fair use of print books.﻿\nMeta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners — potentially destroying them in the process, according to a report from Politico.",
-    "sourceUrl": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "id": "auto-7bb051d5bf71",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "summary": "Although major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable). This startup  was founded in June 2024 to help labs understand their models better.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
     "auto": true,
     "metiers": [
       "management",
@@ -382,239 +332,12 @@
     "resources": []
   },
   {
-    "id": "auto-764fda784ae2",
-    "date": "2026-12-14",
-    "source": "The Verge",
-    "title": "Stack Overflow’s boss insists it isn’t dying",
-    "summary": "Wonderful to see you. Do you have detectors? How do you think about that?",
-    "sourceUrl": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-8f5741f38e62",
-    "date": "2026-12-13",
+    "id": "auto-43f118581d7a",
+    "date": "2026-12-15",
     "source": "TechCrunch",
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products, according to Bloomberg’s Mark Gurman, who writes that this will be “the biggest product frenzy in Apple history.”\nFor starters, Apple reportedly plans to launch the most iPhones ever in a single calendar year, with an iPhone 18 and 18e (budget versions of the already available iPhone 18 Pro) coming early in the year, followed by the iPhone Air 2.",
-    "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-81c6dac764a0",
-    "date": "2026-12-13",
-    "source": "TechCrunch",
-    "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-    "summary": "This genre of videos and music — “Viking slop” — is a recent iteration of AI-generated memes circulating online. Gabriele told TechCrunch. As these Viking slop songs circulate on TikTok, another trend has persisted that often misinforms viewers about actual history: the AI-generated POV (point-of-view) video.",
-    "sourceUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-602f3ea3b04b",
-    "date": "2026-12-13",
-    "source": "TechCrunch",
-    "title": "Claude users’ biggest request is AI safety",
-    "summary": "However, the self-reported benefits seemed much narrower among software and IT professionals, where only 5% more respondents said they’d benefited — and among self-employed software and IT professionals, the negative responses outweighed the positive by 3%.",
-    "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-392619e752cb",
-    "date": "2026-12-13",
-    "source": "TechCrunch",
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "summary": "This genre of videos and music — “Viking slop” — is a recent iteration of AI-generated memes circulating online. Gabriele told TechCrunch. As these Viking slop songs circulate TikTok, another trend has persisted that often misinforms viewers about actual history: the AI-generated POV (point-of-view) video.",
-    "sourceUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-4d64bf9561c2",
-    "date": "2026-12-13",
-    "source": "TechCrunch",
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "summary": "Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: Old-school video games like Tetris, Space Invaders, and Frogger.",
-    "sourceUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1092c7a737a3",
-    "date": "2026-12-12",
-    "source": "TechCrunch",
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "summary": "Google has reportedly suspended its work with Mercor, an AI data labeling startup that’s spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S. Forbes reported that Google — one of Mercor’s biggest customers — has paused its work with the data labeler.",
-    "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-2f46df91b6db",
-    "date": "2026-12-12",
-    "source": "TechCrunch",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "summary": "“Anthropic is explicitly, intentionally racing toward recursive self-improvement,” Weinberg said. Both Anthropic and OpenAI have publicly committed to embedding third-party safety evaluators inside their labs after several safety incidents.",
-    "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-77edadc1211c",
-    "date": "2026-12-12",
-    "source": "TechCrunch",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "summary": "For example, the WSJ says sales of OpenAI’s enterprise product missed the company’s revenue target by 42%. Overall, the company’s sales to corporate customers only grew a reported 1% month-over-month, while its consumer business grew 6%.",
-    "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-cc07113791c6",
-    "date": "2026-12-12",
-    "source": "TechCrunch",
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "summary": "Hyprlabs says it won’t charge a delivery fee — customers who get food delivered by Roobot won’t have to pay the company a cent. Customers pay precisely zero for delivery. The company said each delivery costs the firm about 20 cents.",
-    "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "genai-product",
-      "data",
-      "nocode"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1221b6ac4231",
-    "date": "2026-12-12",
-    "source": "The Verge",
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "summary": "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger. Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "summary": "On Tuesday, Nvidia joined the growing crowd of tech companies to release a decision model: Nvidia Nemotron 3.5 Decision, an open-weight, customizable, 8 billion parameter model. Amazon also launched a small, open weight decision model. Nvidia offers developers usage examples and post-training instructions.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
     "auto": true,
     "metiers": [
       "csm",
@@ -623,7 +346,307 @@
       "tech"
     ],
     "themes": [
+      "llm",
       "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-14dc9c220960",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "summary": "The virus works by altering a target’s configuration files — usually Markdown files like “Agents.md” or “Claude.md,” which are read every time an AI agent begins a session. Because configuration files are often loaded from shared repositories, the virus can spread quickly once a repo has been compromised.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-5525b8f1937c",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "summary": "Shinkle recognizes success when she sees people “making bids for the robot’s attention.” The decision to prioritize the character of the robot stemmed from a lesson she learned as an engineer at Boston Dynamics, where she was initially frustrated by people anthropomorphizing the robots she had programmed.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-98c6b87180fc",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "AI agents are running into a busywork problem",
+    "summary": "In one day, the team asked another agent for permission 61,435 times. In short, the agents were doing busywork. With each team given 1 million tokens and four hours per problem, the swarms struggled to show any advantage over the solo agents, with a solo Codex agent performing the best.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-809a3077f821",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "summary": "Nvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. In late November, Nvidia also introduced a new set of controls on its chips, including tracking requirements. export-control limitations.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f95f531be0eb",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "summary": "“I applied like five times,” he says. This includes around 300,000 monthly active users and 50,000 daily active users, many of whom are using Freebuff for their side projects, classes at school, and sometimes contract work.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-3d0dfa0d47c3",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "summary": "On December 14, Meta is restricting how personal assistants can use WhatsApp. A Meta spokesperson said its policy banning AI companies from using WhatsApp’s Business API applies to all AI assistants and that Muse itself doesn’t use that API to serve customers.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-81906828a5ee",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "summary": "Once you make the widget, it will show up as an option when you try to add a new widget to your phone’s home screen. You can also add a widget to the home screen directly from the chat.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-e87e02aded45",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "summary": "The startup estimates that installing its software on every data center running inference could double the computing capacity available without increasing the power that they need. utility to test its power-management software.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-aa83af113eb3",
+    "date": "2026-12-15",
+    "source": "TechCrunch",
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "summary": "Oracle’s “remaining performance obligations” (RPO) remained massive at $638 billion, up $115 billion year-over-year. Oracle said it expects to defer about $110 billion in upfront cash outlays.",
+    "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4be2f6ec4246",
+    "date": "2026-12-15",
+    "source": "MIT Technology Review",
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "summary": "The right data comes from practice, which means reinforcement learning in simulation. Reinforcement learning comes from trial and error repeated until the robot improves. Robots learned to walk through simulation.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-940236a6ee9b",
+    "date": "2026-12-15",
+    "source": "The Verge",
+    "title": "Gemini’s computer use is now free on Mac",
+    "summary": "Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿\nGoogle will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿\nGoogle says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4c8e7aa07bec",
+    "date": "2026-12-15",
+    "source": "The Verge",
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "summary": "The deal will allow Google to use the NYT’s articles across its AI features. The deal will allow Google to use the NYT’s articles across its AI features. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday.",
+    "sourceUrl": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4afa42db7b1f",
+    "date": "2026-12-15",
+    "source": "The Verge",
+    "title": "AI is getting smarter — and better at hiding what it’s up to",
+    "summary": "Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor. Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor. METR says it gave all agents the same prompts.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-3765540da7d1",
+    "date": "2026-12-15",
+    "source": "The Verge",
+    "title": "Muse AI now has a Windows app",
+    "summary": "Now Windows users can chat with Meta’s Muse agent from a desktop app. Now Windows users can chat with Meta’s Muse agent from a desktop app. This new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central reports.",
+    "sourceUrl": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "genai-product"
     ],
     "resources": []
   },
