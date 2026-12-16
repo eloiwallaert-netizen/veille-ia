@@ -1,5 +1,384 @@
 [
   {
+    "id": "auto-bab42aca1526",
+    "date": "2026-12-16",
+    "source": "OpenAI",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "summary": "For Deutsche Telekom, OpenAI brought more than the underlying model. “We stress-test the model,” she says. Real-time translation integrated into a working telecommunications-network experience, without requiring customers to install a separate application.",
+    "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-49d14c1f92e5",
+    "date": "2026-12-16",
+    "source": "Google AI Blog",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium brings state-of-the-art penetration testing capabilities built for agents like Red Agent. Gemini Titanium introduces three new cybersecurity capabilities not previously trained into Gemini models:\n5.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-19e31c1d63ba",
+    "date": "2026-12-16",
+    "source": "Hugging Face",
+    "title": "Hugging Face Memo Series",
+    "summary": "High capability open and closed models carry comparable risks and benefits. Open weights have historically catalyzed innovation and research, with the vast majority of published research, including on security related topics, currently relying on open weight models.",
+    "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f258e33b5eb5",
+    "date": "2026-12-16",
+    "source": "Hugging Face",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "summary": "Figure 3: Single-thread encode speedup of tokenizers 1.0 over 0.23. Figure 5 (animated): bitcannon splitting a line of text into pre-tokens. Tokenizers v1 has one process-wide thread pool.",
+    "sourceUrl": "https://huggingface.co/blog/tokenizers-v1-release",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-09e0afba4943",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+    "summary": "Expense management company Ramp is raising a $3 billion primary financing round at a $78 billion valuation, money that the company says will go towards improving its own financial platform and bevy of side AI products. This is Ramp’s third fundraise this year.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-389fc7a5346d",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "summary": "New features for teens aged 13 to 17, including break reminders, are arriving today, with more changes coming in February. To encourage teens to take a break, the company will show them reminders after 15 minutes of continuous usage on Facebook or Instagram.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-df2fb08c2cf3",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "summary": "The company is now letting users turn off generative AI features by unselecting “Enable generative AI features” in the Generative AI menu in Settings. Doing this will disable features like Generative Fill, Generative Remove, and Generative Expand, and options for those features will be grayed out.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-bdbf3bef2122",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "summary": "Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after its U.S. Meta’s agent will be available on WhatsApp, but the company said that it doesn’t rely on the WhatsApp Business API. downloads, per Sensor Tower.",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c2431685fe9b",
+    "date": "2026-12-16",
+    "source": "MIT Technology Review",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "summary": "The primacy of the internet’s bot army is just one of the review’s findings about how the web is changing. Cloudflare says that when it grouped the bots by their purpose, a striking trend emerged: Search crawlers have almost been overtaken by bots trawling the web for data to train AI models.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-e5d3209b7348",
+    "date": "2026-12-16",
+    "source": "MIT Technology Review",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "summary": "The term “on-prem” once implied an isolated setup: The data center was the data center, the cloud was the cloud, and the two didn’t really commingle. Modern on-prem environments now integrate directly with public cloud services, and both environments are often managed via the same tooling.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "marketing",
+      "ops",
+      "product"
+    ],
+    "themes": [
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-466db88afb32",
+    "date": "2026-12-16",
+    "source": "MIT Technology Review",
+    "title": "Making data security an advantage in the AI era",
+    "summary": "If you have to be data-driven, you have to unlock the value of the data. You mentioned data tokenization. It's securing your data when your data comes within your environment.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-abd11cb3bd40",
+    "date": "2026-12-16",
+    "source": "The Verge",
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "summary": "Adobe is making generative features optional following online labeling issues around what is and isn’t AI fakery. Adobe is making generative features optional following online labeling issues around what is and isn’t AI fakery.",
+    "sourceUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product"
+    ],
+    "themes": [
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c08d0e268cda",
+    "date": "2026-12-16",
+    "source": "The Verge",
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "summary": "Four states argue AI giants including OpenAI, Anthropic, Google, Meta, and SpaceX are endangering the public by building systems they can’t reliably control. Four states argue AI giants including OpenAI, Anthropic, Google, Meta, and SpaceX are endangering the public by building systems they can’t reliably control.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-3e457bc6400d",
+    "date": "2026-12-16",
+    "source": "The Verge",
+    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "summary": "Skydive doesn’t do that. Skydive is a patient listener. Skydive feels more like an assistant than the actual voice assistant I use on my phone\nBut I think viewing Skydive as a supercharged voice input system kind of misses the point.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-91d0dd82b0c3",
+    "date": "2026-12-16",
+    "source": "The Verge",
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "summary": "Uber said it fulfilled just four rides coming from third-party agents in Q3. The Uber Eats food order figures were not much better: “Around 500” orders came in through agents during the week of Halloween, the company said.",
+    "sourceUrl": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-797e8d8a0662",
+    "date": "2026-12-15",
+    "source": "The Verge",
+    "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+    "summary": "Lyria 4 generates songs with a timestamped outline so you can edit specific sections without starting from scratch.﻿\nLyria 4 generates songs with a timestamped outline so you can edit specific sections without starting from scratch.﻿\nLyria 4, the latest version of Google’s music-making AI, will start with an outline before it generates songs, including “sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.” The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-a06404bd8c75",
+    "date": "2026-12-15",
+    "source": "The Verge",
+    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+    "summary": "The Wikipedia operator said it doesn’t expect skyrocketing costs to ease up any time soon.﻿\nThe Wikipedia operator said it doesn’t expect skyrocketing costs to ease up any time soon.﻿\nThe Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-3234257a61f6",
     "date": "2026-12-15",
     "source": "OpenAI",
@@ -288,365 +667,6 @@
       "llm",
       "genai-product",
       "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-244b9197c2f1",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "summary": "“Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment,” the filing explained. Allstate didn’t file anything with the SEC until now and, despite its promised payouts, still says the impacts are immaterial.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7bb051d5bf71",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "summary": "Although major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable). This startup  was founded in June 2024 to help labs understand their models better.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-43f118581d7a",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "summary": "On Tuesday, Nvidia joined the growing crowd of tech companies to release a decision model: Nvidia Nemotron 3.5 Decision, an open-weight, customizable, 8 billion parameter model. Amazon also launched a small, open weight decision model. Nvidia offers developers usage examples and post-training instructions.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-14dc9c220960",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "summary": "The virus works by altering a target’s configuration files — usually Markdown files like “Agents.md” or “Claude.md,” which are read every time an AI agent begins a session. Because configuration files are often loaded from shared repositories, the virus can spread quickly once a repo has been compromised.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-5525b8f1937c",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "summary": "Shinkle recognizes success when she sees people “making bids for the robot’s attention.” The decision to prioritize the character of the robot stemmed from a lesson she learned as an engineer at Boston Dynamics, where she was initially frustrated by people anthropomorphizing the robots she had programmed.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-98c6b87180fc",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "AI agents are running into a busywork problem",
-    "summary": "In one day, the team asked another agent for permission 61,435 times. In short, the agents were doing busywork. With each team given 1 million tokens and four hours per problem, the swarms struggled to show any advantage over the solo agents, with a solo Codex agent performing the best.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-809a3077f821",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "summary": "Nvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. In late November, Nvidia also introduced a new set of controls on its chips, including tracking requirements. export-control limitations.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-f95f531be0eb",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "summary": "“I applied like five times,” he says. This includes around 300,000 monthly active users and 50,000 daily active users, many of whom are using Freebuff for their side projects, classes at school, and sometimes contract work.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-3d0dfa0d47c3",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "summary": "On December 14, Meta is restricting how personal assistants can use WhatsApp. A Meta spokesperson said its policy banning AI companies from using WhatsApp’s Business API applies to all AI assistants and that Muse itself doesn’t use that API to serve customers.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-81906828a5ee",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "summary": "Once you make the widget, it will show up as an option when you try to add a new widget to your phone’s home screen. You can also add a widget to the home screen directly from the chat.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "auto": true,
-    "metiers": [
-      "marketing",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-e87e02aded45",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-    "summary": "The startup estimates that installing its software on every data center running inference could double the computing capacity available without increasing the power that they need. utility to test its power-management software.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-aa83af113eb3",
-    "date": "2026-12-15",
-    "source": "TechCrunch",
-    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-    "summary": "Oracle’s “remaining performance obligations” (RPO) remained massive at $638 billion, up $115 billion year-over-year. Oracle said it expects to defer about $110 billion in upfront cash outlays.",
-    "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-4be2f6ec4246",
-    "date": "2026-12-15",
-    "source": "MIT Technology Review",
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "summary": "The right data comes from practice, which means reinforcement learning in simulation. Reinforcement learning comes from trial and error repeated until the robot improves. Robots learned to walk through simulation.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-940236a6ee9b",
-    "date": "2026-12-15",
-    "source": "The Verge",
-    "title": "Gemini’s computer use is now free on Mac",
-    "summary": "Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿\nGoogle will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿\nGoogle says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-4c8e7aa07bec",
-    "date": "2026-12-15",
-    "source": "The Verge",
-    "title": "The New York Times reaches AI licensing deal with Google",
-    "summary": "The deal will allow Google to use the NYT’s articles across its AI features. The deal will allow Google to use the NYT’s articles across its AI features. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday.",
-    "sourceUrl": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-4afa42db7b1f",
-    "date": "2026-12-15",
-    "source": "The Verge",
-    "title": "AI is getting smarter — and better at hiding what it’s up to",
-    "summary": "Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor. Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor. METR says it gave all agents the same prompts.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-3765540da7d1",
-    "date": "2026-12-15",
-    "source": "The Verge",
-    "title": "Muse AI now has a Windows app",
-    "summary": "Now Windows users can chat with Meta’s Muse agent from a desktop app. Now Windows users can chat with Meta’s Muse agent from a desktop app. This new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central reports.",
-    "sourceUrl": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "genai-product"
     ],
     "resources": []
   },
