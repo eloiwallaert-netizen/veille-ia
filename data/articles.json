@@ -1,5 +1,354 @@
 [
   {
+    "id": "auto-3bf7f4bcfffb",
+    "date": "2026-12-17",
+    "source": "OpenAI",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "summary": "PerfectTed’s events team initially used ChatGPT to help handle sampling requests, but still spent time copying information between platforms. PerfectTed reports around 600 hours returned to events work through the overall automation. Around 600 hours returned to events work through automation.",
+    "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-1602d01abd2f",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "summary": "“What you have is taste,” Dulat said. Dulat said venture investors were far more interested in AI coding tools than in video generation. “Back then, almost nobody believed in AI video, especially venture capitalists,” Dulat said.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-624cc6e8f081",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "summary": "Meta has announced new image and video generation capabilities for its popular consumer agent Muse.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-5d5f694a8826",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "summary": "That wouldn’t be the last time Anthropic revised its safety commitments. According to Jasmine Wang, a safety employee who was fired from OpenAI in October, launch teams were responsible for approving their own safety cases. OpenAI announced agreements with four independent safety evaluation organizations in November.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-ae85e8ca46ca",
+    "date": "2026-12-17",
+    "source": "MIT Technology Review",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "summary": "China’s open-weight models are quickly catching up to American models: They’re now only about three to six months behind in terms of capabilities. The company is now valued at just under $3 trillion, about half its valuation in October.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4c652b419848",
+    "date": "2026-12-16",
+    "source": "OpenAI",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "summary": "Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and spend more time on complex investigations. Brex chose application security for its first tests of Daybreak, OpenAI’s suite of cybersecurity tools.",
+    "sourceUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-d475ccd61a36",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "summary": "Google has launched Titanium, its first dedicated cybersecurity frontier model, to a small coterie of partner organizations, the company announced Wednesday.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c958c4d0f87e",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "summary": "In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-9762098f81f1",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "summary": "Nvidia, Huang and Powell have not confirmed the report. Nvidia’s board said on Monday that Jensen Huang will return to Nvidia as the company’s CEO and president. Nvidia said its board had accepted Huang’s resignation on Wednesday.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-24e793dbe03a",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "summary": "As promised earlier this fall, Meta’s AI agent Muse is now rolling out to Meta glasses. Before Muse, Meta’s glasses already offered AI assistance through multimodal and conversational capabilities. However, Meta notes that users will still need to unlock their phones for Muse to access sensitive information.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c819d0ec6775",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "summary": "Cybersecurity startup Cyera is dedicated to exactly that mission, selling a platform designed to safeguard agent behavior. Cyera, which was founded in 2021, revealed its latest funding round on Wednesday, noting that the cash infusion brings its total valuation to $20 billion.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-14a15c302f35",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "summary": "The new acquisition comes less than two months after Cognition acquired Corridor Security, a startup aimed at securing code written by AI agents. Cognition brought on Alex Stamos as its chief security officer earlier this year.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-db43181a3d67",
+    "date": "2026-12-16",
+    "source": "TechCrunch",
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "summary": "Federal Trade Commission (FTC). After pushback from schools, parents, and politicians, Google has now changed its tune. Apparently, it can remove AI from Google Search, after all.",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-ea7daf6e72e1",
+    "date": "2026-12-16",
+    "source": "The Verge",
+    "title": "You can talk to Muse on Meta’s AI smart glasses now",
+    "summary": "Muse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿\nMuse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿\nMeta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-2d5e1291902f",
+    "date": "2026-12-16",
+    "source": "The Verge",
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). The FTC confirmed the settlement amount in a blog post. The move prompted several major school districts to consider alternatives to Google’s ecosystem.",
+    "sourceUrl": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "auto": true,
+    "metiers": [
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-b58f395e0bf1",
+    "date": "2026-12-16",
+    "source": "The Verge",
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "summary": "The company wants to expand agents’ reach in 2027, even as public safety concerns loom. The company wants to expand agents’ reach in 2027, even as public safety concerns loom.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-bab42aca1526",
     "date": "2026-12-16",
     "source": "OpenAI",
@@ -311,360 +660,6 @@
     "themes": [
       "llm",
       "agents",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-91d0dd82b0c3",
-    "date": "2026-12-16",
-    "source": "The Verge",
-    "title": "AI shopping is glitchy, messy, and maybe great for business",
-    "summary": "Uber said it fulfilled just four rides coming from third-party agents in Q3. The Uber Eats food order figures were not much better: “Around 500” orders came in through agents during the week of Halloween, the company said.",
-    "sourceUrl": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-797e8d8a0662",
-    "date": "2026-12-15",
-    "source": "The Verge",
-    "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-    "summary": "Lyria 4 generates songs with a timestamped outline so you can edit specific sections without starting from scratch.﻿\nLyria 4 generates songs with a timestamped outline so you can edit specific sections without starting from scratch.﻿\nLyria 4, the latest version of Google’s music-making AI, will start with an outline before it generates songs, including “sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.” The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a06404bd8c75",
-    "date": "2026-12-15",
-    "source": "The Verge",
-    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-    "summary": "The Wikipedia operator said it doesn’t expect skyrocketing costs to ease up any time soon.﻿\nThe Wikipedia operator said it doesn’t expect skyrocketing costs to ease up any time soon.﻿\nThe Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-3234257a61f6",
-    "date": "2026-12-15",
-    "source": "OpenAI",
-    "title": "The judgement bubble",
-    "summary": "Your advisor can hear what you hear and see what you see. Would you be a good puppet? You hear a joke only after you see the smile.",
-    "sourceUrl": "https://openai.com/index/the-judgement-bubble",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-4474ad40f155",
-    "date": "2026-12-15",
-    "source": "OpenAI",
-    "title": "Dynamic Weird Machine Programming",
-    "summary": "Driving a live heap corruption exploit with a reasoning model. In other words, skilled exploit writers used to work out the exploit and then run it. Exploit writers already use LLMs to find vulnerabilities and develop exploits.",
-    "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-6276ecf02783",
-    "date": "2026-12-15",
-    "source": "OpenAI",
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "summary": "September 2025 to November 2026 (1× = typical firms in September 2025)\nSeptember 2025 typical firm across all eligible firms = 1×\nNov 2026 · 8.1× gap · Frontier firms 19.9× · Typical firms 2.5×\nEach month, we rank eligible firms by output tokens per active user (1× = typical firms in September 2025).",
-    "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-b998739adf02",
-    "date": "2026-12-15",
-    "source": "OpenAI",
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review. Meesho built mReview with GPT‑6.1 Sol⁠ and the Codex SDK⁠(opens in a new window) to catch those problems while developers are still working on a change.",
-    "sourceUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-cfa097ca476c",
-    "date": "2026-12-15",
-    "source": "Google AI Blog",
-    "title": "A more helpful creative agent in Google Flow",
-    "summary": "Early access begins today for eligible Google AI Ultra subscribers on desktop web at flow.google.com. Today, we're introducing a redesigned, more powerful agent in Google Flow in early access for Google AI Ultra subscribers. Early access rolling out to eligible Google AI Ultra subscribers on desktop web (18+).",
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-4655025a1918",
-    "date": "2026-12-15",
-    "source": "Google AI Blog",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "summary": "We're sharing new case studies showing how scientists use Gemini models in Google Antigravity across quantum physics, enzyme engineering, and simulation software. B, Partnering with Gemini across all three approaches. Explore scientific workflows in Google Antigravity.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a4534d543522",
-    "date": "2026-12-15",
-    "source": "Google AI Blog",
-    "title": "How scientists really use AI, according to new data",
-    "summary": "Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over 22,000 specialized AI models and tools, and surveyed more than 1,600 scientists.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-77ed80f7ef22",
-    "date": "2026-12-15",
-    "source": "Google AI Blog",
-    "title": "3 things we learned from 60 million AI interactions",
-    "summary": "AI & Economy Research Program Co-Lead, Chief Economist’s Office\nAI & Economy Research Program Co-Lead, Technology & Society\nWe released new findings from our ATLAS 2.0 report, analyzing 60 million global AI interactions to understand how people use tools like Gemini.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-0eed3d618a97",
-    "date": "2026-12-15",
-    "source": "Hugging Face",
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "summary": "NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model (TFM) encoder to make predictions on tabular data. Kumo-Labs TLP answers precisely this question. Finally, we compare runtimes of Kumo-Labs TLP vs.",
-    "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-ba2aeecae33d",
-    "date": "2026-12-15",
-    "source": "Hugging Face",
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "summary": "We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. Ash-Droid learned its skills on a Franka arm. This post shows two tasks on one arm and one desk.",
-    "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7b1a45eb0a6a",
-    "date": "2026-12-15",
-    "source": "Hugging Face",
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "summary": "Data-efficient continued training. Generalizing across model architectures. Controlled missingness diagnosis across 138 synthetic configurations.",
-    "sourceUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1c1029e3ac6a",
-    "date": "2026-12-15",
-    "source": "Hugging Face",
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "summary": "Diffusers.js needs a browser with WebGPU. It makes a 1024×1024 image in 4 steps. Diffusers.js ran on Dawn, Chrome's WebGPU implementation.",
-    "sourceUrl": "https://huggingface.co/blog/diffusersjs",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a914997cff1f",
-    "date": "2026-12-15",
-    "source": "Hugging Face",
-    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-    "summary": "Each model reads in its default voice. In Phonon 4.5M 9 voices, the 9 voices are embedded in the weights. For the other models, use hf://gradium/phonon-6.8m-en or hf://gradium/phonon-4.5m-en-9voices.",
-    "sourceUrl": "https://huggingface.co/blog/phonon-small",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
       "genai-product",
       "data"
     ],
