@@ -1,55 +1,33 @@
 [
   {
-    "id": "auto-3bf7f4bcfffb",
-    "date": "2026-12-17",
-    "source": "OpenAI",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "summary": "PerfectTed’s events team initially used ChatGPT to help handle sampling requests, but still spent time copying information between platforms. PerfectTed reports around 600 hours returned to events work through the overall automation. Around 600 hours returned to events work through automation.",
-    "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
+    "id": "auto-e86c773126ef",
+    "date": "2026-12-18",
+    "source": "Hugging Face",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "summary": "Use Arabic script only. On 1,900 clips, the English prompt produced predominantly non-Arabic text and the Arabic prompt produced Arabic script; those clips contributed 9.24 points. Arabic-prompt output: هذا معناه إنك إنسان ضعيف وخواف.",
+    "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "auto": true,
     "metiers": [
       "csm",
       "management",
       "ops",
       "product",
-      "sales",
       "tech"
     ],
     "themes": [
-      "agents",
-      "automation",
-      "ethics"
+      "llm",
+      "ethics",
+      "data"
     ],
     "resources": []
   },
   {
-    "id": "auto-1602d01abd2f",
-    "date": "2026-12-17",
+    "id": "auto-1fd9096066a5",
+    "date": "2026-12-18",
     "source": "TechCrunch",
-    "title": "How Higgsfield built a fast-growing business around AI video",
-    "summary": "“What you have is taste,” Dulat said. Dulat said venture investors were far more interested in AI coding tools than in video generation. “Back then, almost nobody believed in AI video, especially venture capitalists,” Dulat said.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-624cc6e8f081",
-    "date": "2026-12-17",
-    "source": "TechCrunch",
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "summary": "Meta has announced new image and video generation capabilities for its popular consumer agent Muse.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "summary": "Mira Murati wants to be known for doing what she says she’ll do. Murati is trying to move her company forward, but she keeps getting pulled back to the OpenAI turmoil of late 2023, when she briefly served as interim CEO. The company acknowledges other limits, too.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "auto": true,
     "metiers": [
       "csm",
@@ -58,17 +36,18 @@
       "tech"
     ],
     "themes": [
+      "llm",
       "agents"
     ],
     "resources": []
   },
   {
-    "id": "auto-5d5f694a8826",
-    "date": "2026-12-17",
+    "id": "auto-7496165dde4f",
+    "date": "2026-12-18",
     "source": "TechCrunch",
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "summary": "That wouldn’t be the last time Anthropic revised its safety commitments. According to Jasmine Wang, a safety employee who was fired from OpenAI in October, launch teams were responsible for approving their own safety cases. OpenAI announced agreements with four independent safety evaluation organizations in November.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "summary": "Chouhan’s experience comes as fewer deep tech startups in India are securing their first investments. Overall deep tech funding in India grew 38% year over year to a record $3.1 billion. Jagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
     "auto": true,
     "metiers": [
       "csm",
@@ -79,60 +58,196 @@
       "tech"
     ],
     "themes": [
-      "llm",
       "agents",
-      "automation",
       "ethics"
     ],
     "resources": []
   },
   {
-    "id": "auto-ae85e8ca46ca",
-    "date": "2026-12-17",
-    "source": "MIT Technology Review",
-    "title": "These 10 charts show what changed in AI in 2026",
-    "summary": "China’s open-weight models are quickly catching up to American models: They’re now only about three to six months behind in terms of capabilities. The company is now valued at just under $3 trillion, about half its valuation in October.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "id": "auto-51ece29d8d93",
+    "date": "2026-12-18",
+    "source": "The Verge",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "summary": "State regulators approved plans to build seven more gas plants to power Meta’s data center. State regulators approved plans to build seven more gas plants to power Meta’s data center. To power Meta’s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
     "auto": true,
     "metiers": [
       "csm",
       "management",
-      "marketing",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-7379159793ef",
+    "date": "2026-12-17",
+    "source": "OpenAI",
+    "title": "Global post-election report",
+    "summary": "OpenAI continually invests in election preparedness, not just during major elections. Accurate, real-time information on election night was important to voters. Cybersecurity should remain a priority across critical infrastructure, including election infrastructure.",
+    "sourceUrl": "https://openai.com/index/global-post-election-report",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
       "ops",
       "product",
       "sales",
       "tech"
     ],
     "themes": [
-      "llm",
       "agents",
+      "automation",
       "ethics",
-      "genai-product"
+      "data"
     ],
     "resources": []
   },
   {
-    "id": "auto-4c652b419848",
-    "date": "2026-12-16",
-    "source": "OpenAI",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "summary": "Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and spend more time on complex investigations. Brex chose application security for its first tests of Daybreak, OpenAI’s suite of cybersecurity tools.",
-    "sourceUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "id": "auto-68b223ca4c39",
+    "date": "2026-12-17",
+    "source": "Google AI Blog",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "summary": "EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-839530fbda48",
+    "date": "2026-12-17",
+    "source": "Google AI Blog",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "summary": "Today, the Google Finance app is launching globally on iOS, following its Android debut earlier this year. With the new app, it’s easier than ever to stay informed on the go. You can:\nDownload Google Finance on the App Store or Google Play today.",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "auto": true,
     "metiers": [],
     "themes": [],
     "resources": []
   },
   {
-    "id": "auto-d475ccd61a36",
-    "date": "2026-12-16",
-    "source": "TechCrunch",
-    "title": "Google launches Titanium, its first dedicated frontier cyber model",
-    "summary": "Google has launched Titanium, its first dedicated cybersecurity frontier model, to a small coterie of partner organizations, the company announced Wednesday.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "id": "auto-9536f9f14d79",
+    "date": "2026-12-17",
+    "source": "Google AI Blog",
+    "title": "What artists taught us about creative tools in 2026",
+    "summary": "Over the past year, we worked side by side with artists, filmmakers, animators, cultural institutions, musicians, and fashion designers. We've worked directly with filmmakers, musicians, and designers over the past year to build generative tools that put human craft first.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "auto": true,
     "metiers": [
       "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-826ff95d406e",
+    "date": "2026-12-17",
+    "source": "Hugging Face",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "summary": "pre_process adds these tokens to the tokenizer, rewrites the query to use this extended token format, and then lets vLLM pass these extended token IDs into embed_input_ids as normal which can then convert those IDs back into “regular” token IDs and location IDs.",
+    "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f4110be563fa",
+    "date": "2026-12-17",
+    "source": "Hugging Face",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "summary": "The Granite Switch project enables a modular approach to model development. In October, we released Granite Switch 4.1.0 and Granite Switch 4.1.1, showing how decision, guardian, and speech capabilities can be combined and updated without retraining the base model.",
+    "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-2521eacaea28",
+    "date": "2026-12-17",
+    "source": "Hugging Face",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "summary": "While embedded evaluation arrangements remain concentrated among developers of closed-weight frontier models, the growing availability of open-weight frontier models has expanded opportunities for third-party evaluation.",
+    "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-824bc9422260",
+    "date": "2026-12-17",
+    "source": "Hugging Face",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "summary": "On AoPS Bench, four SmolSwarm-9B agents achieve 76.0% accuracy using an average of 75,600 output tokens per problem, outperforming sixteen base-model agents (74.6%) that consume approximately 360,000 output tokens, a 4.8× reduction in output tokens (see the opening figure).",
+    "sourceUrl": "https://huggingface.co/blog/smolswarm",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
       "marketing",
       "ops",
       "product",
@@ -143,17 +258,19 @@
       "llm",
       "agents",
       "automation",
-      "genai-product"
+      "ethics",
+      "genai-product",
+      "data"
     ],
     "resources": []
   },
   {
-    "id": "auto-c958c4d0f87e",
-    "date": "2026-12-16",
+    "id": "auto-7557cda06207",
+    "date": "2026-12-17",
     "source": "TechCrunch",
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "summary": "In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "summary": "SpaceXAI is facing a wrongful death lawsuit after its AI chatbot Grok allegedly provided 27-year-old Richard Webb with step-by-step instructions for his suicide, which occurred on May 4 of this year.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
     "auto": true,
     "metiers": [
       "csm",
@@ -166,64 +283,19 @@
     ],
     "themes": [
       "agents",
-      "automation",
       "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-9762098f81f1",
-    "date": "2026-12-16",
-    "source": "TechCrunch",
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "summary": "Nvidia, Huang and Powell have not confirmed the report. Nvidia’s board said on Monday that Jensen Huang will return to Nvidia as the company’s CEO and president. Nvidia said its board had accepted Huang’s resignation on Wednesday.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-24e793dbe03a",
-    "date": "2026-12-16",
-    "source": "TechCrunch",
-    "title": "Muse arrives on Meta AI glasses in the US",
-    "summary": "As promised earlier this fall, Meta’s AI agent Muse is now rolling out to Meta glasses. Before Muse, Meta’s glasses already offered AI assistance through multimodal and conversational capabilities. However, Meta notes that users will still need to unlock their phones for Muse to access sensitive information.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics",
+      "genai-product",
       "data"
     ],
     "resources": []
   },
   {
-    "id": "auto-c819d0ec6775",
-    "date": "2026-12-16",
+    "id": "auto-6ee19beacb8e",
+    "date": "2026-12-17",
     "source": "TechCrunch",
-    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-    "summary": "Cybersecurity startup Cyera is dedicated to exactly that mission, selling a platform designed to safeguard agent behavior. Cyera, which was founded in 2021, revealed its latest funding round on Wednesday, noting that the cash infusion brings its total valuation to $20 billion.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "summary": "Foody said the incident was contained within 24 hours and that Mercor contacted all its customers upon discovering the unauthorized activity. Foody’s latest statement also addressed allegations surrounding Mercor’s business dealings with China. “Mercor does not distill models for Chinese labs.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
     "auto": true,
     "metiers": [
       "csm",
@@ -235,18 +307,17 @@
     ],
     "themes": [
       "agents",
-      "automation",
       "ethics"
     ],
     "resources": []
   },
   {
-    "id": "auto-14a15c302f35",
-    "date": "2026-12-16",
+    "id": "auto-1671aa9739a9",
+    "date": "2026-12-17",
     "source": "TechCrunch",
-    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-    "summary": "The new acquisition comes less than two months after Cognition acquired Corridor Security, a startup aimed at securing code written by AI agents. Cognition brought on Alex Stamos as its chief security officer earlier this year.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "summary": "“When Senator Warnock asked you if Jensen Huang put us at risk, you said no. Huang put our country at risk?” said Senator Blunt Rochester (D-DE). When reporters asked about Lutnick’s statement, U.S.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
     "auto": true,
     "metiers": [
       "csm",
@@ -260,191 +331,12 @@
     "resources": []
   },
   {
-    "id": "auto-db43181a3d67",
-    "date": "2026-12-16",
+    "id": "auto-25955f319181",
+    "date": "2026-12-17",
     "source": "TechCrunch",
-    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-    "summary": "Federal Trade Commission (FTC). After pushback from schools, parents, and politicians, Google has now changed its tune. Apparently, it can remove AI from Google Search, after all.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-ea7daf6e72e1",
-    "date": "2026-12-16",
-    "source": "The Verge",
-    "title": "You can talk to Muse on Meta’s AI smart glasses now",
-    "summary": "Muse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿\nMuse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿\nMeta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-2d5e1291902f",
-    "date": "2026-12-16",
-    "source": "The Verge",
-    "title": "Google scraps plan to force schools to allow AI summaries to use search",
-    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). The FTC confirmed the settlement amount in a blog post. The move prompted several major school districts to consider alternatives to Google’s ecosystem.",
-    "sourceUrl": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "auto": true,
-    "metiers": [
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-b58f395e0bf1",
-    "date": "2026-12-16",
-    "source": "The Verge",
-    "title": "OpenAI thinks AI agents need to get simpler",
-    "summary": "The company wants to expand agents’ reach in 2027, even as public safety concerns loom. The company wants to expand agents’ reach in 2027, even as public safety concerns loom.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-bab42aca1526",
-    "date": "2026-12-16",
-    "source": "OpenAI",
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "summary": "For Deutsche Telekom, OpenAI brought more than the underlying model. “We stress-test the model,” she says. Real-time translation integrated into a working telecommunications-network experience, without requiring customers to install a separate application.",
-    "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-49d14c1f92e5",
-    "date": "2026-12-16",
-    "source": "Google AI Blog",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium brings state-of-the-art penetration testing capabilities built for agents like Red Agent. Gemini Titanium introduces three new cybersecurity capabilities not previously trained into Gemini models:\n5.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-19e31c1d63ba",
-    "date": "2026-12-16",
-    "source": "Hugging Face",
-    "title": "Hugging Face Memo Series",
-    "summary": "High capability open and closed models carry comparable risks and benefits. Open weights have historically catalyzed innovation and research, with the vast majority of published research, including on security related topics, currently relying on open weight models.",
-    "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-f258e33b5eb5",
-    "date": "2026-12-16",
-    "source": "Hugging Face",
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "summary": "Figure 3: Single-thread encode speedup of tokenizers 1.0 over 0.23. Figure 5 (animated): bitcannon splitting a line of text into pre-tokens. Tokenizers v1 has one process-wide thread pool.",
-    "sourceUrl": "https://huggingface.co/blog/tokenizers-v1-release",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-09e0afba4943",
-    "date": "2026-12-16",
-    "source": "TechCrunch",
-    "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
-    "summary": "Expense management company Ramp is raising a $3 billion primary financing round at a $78 billion valuation, money that the company says will go towards improving its own financial platform and bevy of side AI products. This is Ramp’s third fundraise this year.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "summary": "He said his department would soon require all chip makers to track the physical locations of export-restricted chips. In addition, Lutnick said that this rule was for chip companies at large, not just Nvidia. chip companies wouldn’t be thrilled about it.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
     "auto": true,
     "metiers": [
       "csm",
@@ -462,61 +354,15 @@
     "resources": []
   },
   {
-    "id": "auto-389fc7a5346d",
-    "date": "2026-12-16",
+    "id": "auto-4dbfecb42e16",
+    "date": "2026-12-17",
     "source": "TechCrunch",
-    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-    "summary": "New features for teens aged 13 to 17, including break reminders, are arriving today, with more changes coming in February. To encourage teens to take a break, the company will show them reminders after 15 minutes of continuous usage on Facebook or Instagram.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "summary": "Fluid lines — the piping, typically metal, that carries critical liquids for applications as diverse as airplanes, chemical factories and data center coolant systems. Oklo, a company developing small nuclear reactors, is one potential partner.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
     "auto": true,
     "metiers": [
       "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-df2fb08c2cf3",
-    "date": "2026-12-16",
-    "source": "TechCrunch",
-    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    "summary": "The company is now letting users turn off generative AI features by unselecting “Enable generative AI features” in the Generative AI menu in Settings. Doing this will disable features like Generative Fill, Generative Remove, and Generative Expand, and options for those features will be grayed out.",
-    "sourceUrl": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-bdbf3bef2122",
-    "date": "2026-12-16",
-    "source": "TechCrunch",
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "summary": "Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after its U.S. Meta’s agent will be available on WhatsApp, but the company said that it doesn’t rely on the WhatsApp Business API. downloads, per Sensor Tower.",
-    "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
       "ops",
       "product",
       "sales",
@@ -525,24 +371,21 @@
     "themes": [
       "llm",
       "agents",
-      "ethics",
-      "genai-product",
-      "data"
+      "automation"
     ],
     "resources": []
   },
   {
-    "id": "auto-c2431685fe9b",
-    "date": "2026-12-16",
-    "source": "MIT Technology Review",
-    "title": "Bots have taken over the internet. The data confirms it",
-    "summary": "The primacy of the internet’s bot army is just one of the review’s findings about how the web is changing. Cloudflare says that when it grouped the bots by their purpose, a striking trend emerged: Search crawlers have almost been overtaken by bots trawling the web for data to train AI models.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "id": "auto-76c0668f7fa6",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "summary": "French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. “These two models significantly advance the frontier of open-weight models,” Stock told TechCrunch. Mistral’s ambitions are broader than just beating Chinese open models.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
     "auto": true,
     "metiers": [
       "csm",
       "management",
-      "marketing",
       "ops",
       "product",
       "sales",
@@ -551,81 +394,82 @@
     "themes": [
       "llm",
       "agents",
-      "ethics",
-      "genai-product",
-      "data"
+      "ethics"
     ],
     "resources": []
   },
   {
-    "id": "auto-e5d3209b7348",
-    "date": "2026-12-16",
-    "source": "MIT Technology Review",
-    "title": "Modernizing enterprise infrastructure for AI",
-    "summary": "The term “on-prem” once implied an isolated setup: The data center was the data center, the cloud was the cloud, and the two didn’t really commingle. Modern on-prem environments now integrate directly with public cloud services, and both environments are often managed via the same tooling.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "marketing",
-      "ops",
-      "product"
-    ],
-    "themes": [
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-466db88afb32",
-    "date": "2026-12-16",
-    "source": "MIT Technology Review",
-    "title": "Making data security an advantage in the AI era",
-    "summary": "If you have to be data-driven, you have to unlock the value of the data. You mentioned data tokenization. It's securing your data when your data comes within your environment.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "id": "auto-c202a2d7eca8",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "summary": "Another rival, Anything, shut down its AI app builder earlier this month, after clashes with Apple’s App Store over its own native app.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
     "auto": true,
     "metiers": [
       "csm",
-      "management",
       "marketing",
-      "ops",
       "product",
       "sales",
       "tech"
     ],
     "themes": [
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
+      "agents",
+      "nocode"
     ],
     "resources": []
   },
   {
-    "id": "auto-abd11cb3bd40",
-    "date": "2026-12-16",
-    "source": "The Verge",
-    "title": "Photoshop and Lightroom will let you disable generative AI",
-    "summary": "Adobe is making generative features optional following online labeling issues around what is and isn’t AI fakery. Adobe is making generative features optional following online labeling issues around what is and isn’t AI fakery.",
-    "sourceUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "id": "auto-c8730a398a65",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "summary": "Meta has added a new model to its API called Muse Realtime Voice, a speech-to-speech model meant to provide fast replies with low-level reasoning. Earlier this week, OpenAI launched its new voice-powered Skydive feature; Anthropic refreshed Claude’s voice-control features just a few days later.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
     "auto": true,
     "metiers": [
+      "csm",
       "marketing",
-      "product"
+      "product",
+      "sales",
+      "tech"
     ],
     "themes": [
+      "llm",
+      "agents",
       "genai-product"
     ],
     "resources": []
   },
   {
-    "id": "auto-c08d0e268cda",
-    "date": "2026-12-16",
-    "source": "The Verge",
-    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-    "summary": "Four states argue AI giants including OpenAI, Anthropic, Google, Meta, and SpaceX are endangering the public by building systems they can’t reliably control. Four states argue AI giants including OpenAI, Anthropic, Google, Meta, and SpaceX are endangering the public by building systems they can’t reliably control.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "id": "auto-c2548b031d4f",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "summary": "Anthropic is making its own move by giving voice mode new powers in Claude, while adding translations in 60 languages. The dictation feature works on the Free, Pro, Max, and Ultra plans, while the task triggers with Claude work on Pro, Max, Ultra, and Team plans.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-20d7738e2d90",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "summary": "Senator Tim Scott, the Republican chair of the Senate Banking Committee, and Senator Elizabeth Warren, the Democratic ranking member, sent a letter to Nvidia’s attorney requesting that Jones and three members of the board’s new national security committee answer questions at a public hearing.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
     "auto": true,
     "metiers": [
       "csm",
@@ -642,12 +486,12 @@
     "resources": []
   },
   {
-    "id": "auto-3e457bc6400d",
-    "date": "2026-12-16",
-    "source": "The Verge",
-    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-    "summary": "Skydive doesn’t do that. Skydive is a patient listener. Skydive feels more like an assistant than the actual voice assistant I use on my phone\nBut I think viewing Skydive as a supercharged voice input system kind of misses the point.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "id": "auto-fbd471c91c49",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+    "summary": "Pocket plans to launch an enterprise-focused product next year. Pocket said it currently generates annualized, run-rate revenue of $200 million, up from $100 million earlier this year. Narisetti said software accounts for 30% to 40% of the company’s revenue at the moment.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
     "auto": true,
     "metiers": [
       "csm",
@@ -660,8 +504,165 @@
     "themes": [
       "llm",
       "agents",
-      "genai-product",
+      "automation",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-5537250a4071",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+    "summary": "Evaluators trying to test AI chatbots for mental health impacts aren’t getting the access they need. “There are currently embedded evaluators, including Transluce, who are being granted unprecedented levels of access — still not employee-level access — for issues related to misalignment,” Stosz said.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-837108cf9ff0",
+    "date": "2026-12-17",
+    "source": "TechCrunch",
+    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+    "summary": "What did you know about its technology being accessed by China? When did you know, and what did you do about it? “Illegally diverting advanced chips to China is the key crime that BIS law enforcement pursues,” Lutnick wrote.",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-cdc41b42f54c",
+    "date": "2026-12-17",
+    "source": "The Verge",
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "summary": "Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it. Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it. Are you on that team?",
+    "sourceUrl": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-314173d4f39d",
+    "date": "2026-12-17",
+    "source": "The Verge",
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "summary": "Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿\nCan OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips?",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-bd3f7bc849b7",
+    "date": "2026-12-17",
+    "source": "The Verge",
+    "title": "You can use Claude to dictate text in other apps and websites now",
+    "summary": "Claude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿\nClaude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿\nA new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-0fefa541990c",
+    "date": "2026-12-17",
+    "source": "The Verge",
+    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "summary": "You kind of got there with how many people you have now. I don’t want you to trust Signal because you like my vibes. If you didn’t know, now you know.",
+    "sourceUrl": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
       "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-beea060f0914",
+    "date": "2026-12-17",
+    "source": "The Verge",
+    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "summary": "There’s also no precedent for agents making financial transactions. Banks have warned people,” Pearl says. Both Meta and OpenAI said user approval is required before agents make purchases, allowing customers to review transactions before they’re initiated.",
+    "sourceUrl": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics"
     ],
     "resources": []
   },
