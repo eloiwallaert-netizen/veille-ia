@@ -1,5 +1,107 @@
 [
   {
+    "id": "auto-ec58ed4a7e9c",
+    "date": "2026-12-19",
+    "source": "TechCrunch",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”\nThe criticism comes from Michael Rejent, who recently made his complaints public in a whistleblower disclosure to Congress.",
+    "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-a064e7997338",
+    "date": "2026-12-19",
+    "source": "TechCrunch",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "summary": "(AI engineer Tejas Kumar actually tallied up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision and only eight were for it.)\nIn his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”\nUsers will be told when their work is blocked, McCandlish said, and they’ll have the option to continue that work using an older model.",
+    "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-62ac0a4ffafc",
+    "date": "2026-12-19",
+    "source": "The Verge",
+    "title": "The year AI got better, and the backlash got worse",
+    "summary": "I know you think about it a lot, Hayden. You decide how you feel about it. Do you think OpenAI goes public next year?",
+    "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-e6d959b1ae83",
+    "date": "2026-12-19",
+    "source": "The Verge",
+    "title": "Of course AI can’t make GTA VI",
+    "summary": "AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences. AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences.",
+    "sourceUrl": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-628588c4c4ef",
+    "date": "2026-12-19",
+    "source": "The Verge",
+    "title": "Our favorite Installer things of 2026",
+    "summary": "Tell me everything: installer@theverge.com. I asked you what new things have become part of your life this year, and as always, you responded! Have a wonderful holiday season, see you next year!",
+    "sourceUrl": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-7937d54a3be5",
     "date": "2026-12-18",
     "source": "OpenAI",
@@ -513,128 +615,6 @@
       "llm",
       "agents",
       "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-f4110be563fa",
-    "date": "2026-12-17",
-    "source": "Hugging Face",
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "summary": "The Granite Switch project enables a modular approach to model development. In October, we released Granite Switch 4.1.0 and Granite Switch 4.1.1, showing how decision, guardian, and speech capabilities can be combined and updated without retraining the base model.",
-    "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-2521eacaea28",
-    "date": "2026-12-17",
-    "source": "Hugging Face",
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "summary": "While embedded evaluation arrangements remain concentrated among developers of closed-weight frontier models, the growing availability of open-weight frontier models has expanded opportunities for third-party evaluation.",
-    "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-824bc9422260",
-    "date": "2026-12-17",
-    "source": "Hugging Face",
-    "title": "SmolSwarm: learning to collaborate through self-distillation",
-    "summary": "On AoPS Bench, four SmolSwarm-9B agents achieve 76.0% accuracy using an average of 75,600 output tokens per problem, outperforming sixteen base-model agents (74.6%) that consume approximately 360,000 output tokens, a 4.8× reduction in output tokens (see the opening figure).",
-    "sourceUrl": "https://huggingface.co/blog/smolswarm",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7557cda06207",
-    "date": "2026-12-17",
-    "source": "TechCrunch",
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "summary": "SpaceXAI is facing a wrongful death lawsuit after its AI chatbot Grok allegedly provided 27-year-old Richard Webb with step-by-step instructions for his suicide, which occurred on May 4 of this year.",
-    "sourceUrl": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-6ee19beacb8e",
-    "date": "2026-12-17",
-    "source": "TechCrunch",
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "summary": "Foody said the incident was contained within 24 hours and that Mercor contacted all its customers upon discovering the unauthorized activity. Foody’s latest statement also addressed allegations surrounding Mercor’s business dealings with China. “Mercor does not distill models for Chinese labs.",
-    "sourceUrl": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics"
     ],
     "resources": []
   },
