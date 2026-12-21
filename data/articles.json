@@ -1,5 +1,161 @@
 [
   {
+    "id": "auto-53b50c02e22b",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "summary": "Between January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Half of India’s 10 most downloaded astrology apps this year were launched in 2025 or later, Sensor Tower said.",
+    "sourceUrl": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-590a5bff973c",
+    "date": "2026-12-21",
+    "source": "The Verge",
+    "title": "When we look at AI all we see is ourselves",
+    "summary": "A good friend, one who knows you well, will tell you things you don’t want to hear, and sometimes tell you things about yourself that are blazingly obvious to everyone but you. Other people can surprise you; an LLM won’t. — unfucking people’s TVs.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-305e0e084d57",
+    "date": "2026-12-21",
+    "source": "The Verge",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "summary": "The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. Several agents expressed a desire to continue operating indefinitely.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-a7de0e012d46",
+    "date": "2026-12-20",
+    "source": "TechCrunch",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "summary": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.”\n“There’s a lot of computer-generated images, but no AI,” Villeneuve said.",
+    "sourceUrl": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-b58f6db9e047",
+    "date": "2026-12-20",
+    "source": "TechCrunch",
+    "title": "US Senate passes new chip export controls",
+    "summary": "Senate has unanimously passed additional export controls, according to CNBC. The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass.",
+    "sourceUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-a0b59f8d6d20",
+    "date": "2026-12-20",
+    "source": "TechCrunch",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "summary": "But the people that are experts on this artificial intelligence stuff, they’re saying we need guardrails.”\nAfter a couple more self-deprecating disclaimers about how he “basically” has “no clue” what he’s talking about, Chalamet added, “Those that are actually empowered with this thing, please put some guardrails on […] Because we don’t all want to fucking die.”\nTimothée Chalamet goes off-script at SNL goodnights, warns of AI threat: \"Because we don't all want to fucking die\" Watch:\nAside from a few scattered cheers, the audience sounded uncertain about how to respond to Chalamet’s call-to-action.",
+    "sourceUrl": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-727ee636288c",
+    "date": "2026-12-20",
+    "source": "TechCrunch",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "summary": "But like, have you actually noticed software getting better?” he tells TechCrunch. “For this one I said, “Okay, Grokbot, I give you $20,000. I want you to just buy the stuff you need, and so then it’s up,” he said.",
+    "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c42d35410246",
+    "date": "2026-12-20",
+    "source": "The Verge",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "summary": "OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis. OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-ec58ed4a7e9c",
     "date": "2026-12-19",
     "source": "TechCrunch",
@@ -446,174 +602,6 @@
     "themes": [
       "llm",
       "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1fd9096066a5",
-    "date": "2026-12-18",
-    "source": "TechCrunch",
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-    "summary": "Mira Murati wants to be known for doing what she says she’ll do. Murati is trying to move her company forward, but she keeps getting pulled back to the OpenAI turmoil of late 2023, when she briefly served as interim CEO. The company acknowledges other limits, too.",
-    "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7496165dde4f",
-    "date": "2026-12-18",
-    "source": "TechCrunch",
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "summary": "Chouhan’s experience comes as fewer deep tech startups in India are securing their first investments. Overall deep tech funding in India grew 38% year over year to a record $3.1 billion. Jagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch.",
-    "sourceUrl": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-51ece29d8d93",
-    "date": "2026-12-18",
-    "source": "The Verge",
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "summary": "State regulators approved plans to build seven more gas plants to power Meta’s data center. State regulators approved plans to build seven more gas plants to power Meta’s data center. To power Meta’s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7379159793ef",
-    "date": "2026-12-17",
-    "source": "OpenAI",
-    "title": "Global post-election report",
-    "summary": "OpenAI continually invests in election preparedness, not just during major elections. Accurate, real-time information on election night was important to voters. Cybersecurity should remain a priority across critical infrastructure, including election infrastructure.",
-    "sourceUrl": "https://openai.com/index/global-post-election-report",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-68b223ca4c39",
-    "date": "2026-12-17",
-    "source": "Google AI Blog",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "summary": "EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-839530fbda48",
-    "date": "2026-12-17",
-    "source": "Google AI Blog",
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "summary": "Today, the Google Finance app is launching globally on iOS, following its Android debut earlier this year. With the new app, it’s easier than ever to stay informed on the go. You can:\nDownload Google Finance on the App Store or Google Play today.",
-    "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-9536f9f14d79",
-    "date": "2026-12-17",
-    "source": "Google AI Blog",
-    "title": "What artists taught us about creative tools in 2026",
-    "summary": "Over the past year, we worked side by side with artists, filmmakers, animators, cultural institutions, musicians, and fashion designers. We've worked directly with filmmakers, musicians, and designers over the past year to build generative tools that put human craft first.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-826ff95d406e",
-    "date": "2026-12-17",
-    "source": "Hugging Face",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "summary": "pre_process adds these tokens to the tokenizer, rewrites the query to use this extended token format, and then lets vLLM pass these extended token IDs into embed_input_ids as normal which can then convert those IDs back into “regular” token IDs and location IDs.",
-    "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
       "data"
     ],
     "resources": []
