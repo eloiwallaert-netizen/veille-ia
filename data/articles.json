@@ -1,5 +1,584 @@
 [
   {
+    "id": "auto-454545459dca",
+    "date": "2026-12-22",
+    "source": "MIT Technology Review",
+    "title": "AI in science: 5 existential questions, answered",
+    "summary": "Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.”\nAs for top-shelf research? “There’s some weird magical parameter that just works, and when you change one bit, it doesn’t work anymore,” Krenn says. It just doesn’t help you explore the unknown ones,” he says.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-ea13722bb676",
+    "date": "2026-12-22",
+    "source": "The Verge",
+    "title": "Meta Muses can now talk to each other",
+    "summary": "Muse Network is a social system for Meta’s AI agents. Muse Network is a social system for Meta’s AI agents. Muse Network and shared spaces will be available “everywhere Muse is,” according to Meta.",
+    "sourceUrl": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-6c6bf9729b70",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "title": "Introducing OpenAI Voyager",
+    "summary": "The first model we’re making available through Voyager is GPT-Ada. GPT-Ada and GPT-6.3 Astra used Persistent mode. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation.",
+    "sourceUrl": "https://openai.com/index/voyager",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-161319e6b534",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "summary": "The advance brings physicists closer to simulating, in real-time, how all particles in the Standard Model interact. In a new preprint⁠(opens in a new window), physicists G. This advance could help physicists study the full real-time dynamics of the Standard Model on classical and quantum computers.",
+    "sourceUrl": "https://openai.com/index/gpt-ada-physics",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f63c4d8b71c5",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "title": "The next generation of game development",
+    "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.",
+    "sourceUrl": "https://openai.com/index/next-generation-game-development",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-1c9692f31592",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. GPT‑6.3 Astra took about five. With GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.",
+    "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-996a2b0ffaad",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra.",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-7bf8937b38a7",
+    "date": "2026-12-21",
+    "source": "Google AI Blog",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "summary": "Bring your chat history and preferences with you when you switch to Gemini.If you’re new to Gemini, you can bring your AI chat history with you so you don’t have to start from scratch. If you use a Pixel, you can create one in a few taps.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-a1a890e0b687",
+    "date": "2026-12-21",
+    "source": "Hugging Face",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "summary": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B. With a tree of 34, LFM3-1.7B generates 178 tokens per second, 4.5x the 40 tokens per second without a drafter.",
+    "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-d7185ea5b9e1",
+    "date": "2026-12-21",
+    "source": "Hugging Face",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "summary": "You are ready to launch Microduck in Isaac Sim and connect the Jetson application. One application API connects to Isaac Sim, MuJoCo, or real Microduck. Built with Pollen Robotics’ Microduck, Isaac Sim, Isaac Lab, and the Jetson application.",
+    "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-70e02b673f88",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "summary": "A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella. “Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote.",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-3dba3987313e",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "summary": "OpenAI said that its latest model can operate with very little human direction and that an early precursor to GPT-6.2 Cyber uncovered “multiple vulnerabilities in a major mobile operating system.” The company also said GPT-6.2 Cyber and OpenAI’s GPT-6.3 Astra “each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.” (The kernel is the core of an operating system.)\nThe new tool arrives as cybersecurity professionals face significant strain from a flood of new exploit attempts enabled by LLMs.",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-b0e7b232a28f",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "summary": "Search Engine Roundtable was the first to report on the Google Cloud blog post, before its removal. Google told TechCrunch it pulled the post because its framing didn’t reflect the company’s official Search guidance. The episode highlights a disconnect in messaging between Google’s Search and Cloud businesses.",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-03f0f5320e88",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "summary": "On Monday, Anthropic updated its Sonnet and Opus models to version 5.6.",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-26f65af84593",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "summary": "Most safety experts TechCrunch have spoken to say chain-of-thought — in which the model effectively thinks about its actions out loud — is the best way they have of auditing model safety and behavior.",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-0709c648c56e",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "summary": "On Monday, OpenAI announced a new program called Voyager, designed to allow clients to access unreleased models. Through Voyager, companies and research organizations can partner with OpenAI to work on their hardest problems.",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-8f47520dc9a1",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "summary": "The company says the tool can translate across 75 languages while still protecting users’ privacy. Proton Translate is powered by Lumo, the company’s privacy-focused AI assistant.",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-24f7cebdd11c",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "summary": "The funding will allow the company to expand its team and build a business around its open source software.",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-9ba978cd7e71",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "summary": "The employee who set up the team also created a shared message board so the agents could coordinate their work. The agents then posted around 15,000 messages across group discussions and individual work logs.",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-9d5c7c324c85",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "summary": "Essentially, Amazon is using Instinct for lead generation — getting access to potential customers who might later buy from its site. The experience is enabled by Amazon’s Shopping Model Context Protocol (MCP) and won’t require users to log in or link their Amazon account.",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-e83611b2fea1",
+    "date": "2026-12-21",
+    "source": "TechCrunch",
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+    "summary": "Yet the two models looked identical by one measure OpenAI now wants to use to pace AI development. OpenAI later said an unreleased research model was responsible for much of the activity. Better post-training.”\n​​So how much better could AI models get if their perplexity scores stopped improving altogether?",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-5d589a2e6ed1",
+    "date": "2026-12-21",
+    "source": "MIT Technology Review",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "summary": "But biologists have bristled at one provision in particular: Anthropic asks its recipients to publish results within six months.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-73718ec6f837",
+    "date": "2026-12-21",
+    "source": "The Verge",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "summary": "Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year. Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.",
+    "sourceUrl": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-60c0e7ed2f24",
+    "date": "2026-12-21",
+    "source": "The Verge",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "summary": "‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. ‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-6f66ab28bc63",
+    "date": "2026-12-21",
+    "source": "The Verge",
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "summary": "People just say this to you to disarm you or defang you. GO: Thank you, Nilay. If you want tickets, you have to RSVP.",
+    "sourceUrl": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-130099018c78",
+    "date": "2026-12-21",
+    "source": "The Verge",
+    "title": "Instinct is the first AI agent given access to Amazon listings",
+    "summary": "Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself. Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself. Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations.",
+    "sourceUrl": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-53b50c02e22b",
     "date": "2026-12-21",
     "source": "TechCrunch",
@@ -82,528 +661,6 @@
     "auto": true,
     "metiers": [],
     "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-b58f6db9e047",
-    "date": "2026-12-20",
-    "source": "TechCrunch",
-    "title": "US Senate passes new chip export controls",
-    "summary": "Senate has unanimously passed additional export controls, according to CNBC. The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass.",
-    "sourceUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-a0b59f8d6d20",
-    "date": "2026-12-20",
-    "source": "TechCrunch",
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "summary": "But the people that are experts on this artificial intelligence stuff, they’re saying we need guardrails.”\nAfter a couple more self-deprecating disclaimers about how he “basically” has “no clue” what he’s talking about, Chalamet added, “Those that are actually empowered with this thing, please put some guardrails on […] Because we don’t all want to fucking die.”\nTimothée Chalamet goes off-script at SNL goodnights, warns of AI threat: \"Because we don't all want to fucking die\" Watch:\nAside from a few scattered cheers, the audience sounded uncertain about how to respond to Chalamet’s call-to-action.",
-    "sourceUrl": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-727ee636288c",
-    "date": "2026-12-20",
-    "source": "TechCrunch",
-    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "summary": "But like, have you actually noticed software getting better?” he tells TechCrunch. “For this one I said, “Okay, Grokbot, I give you $20,000. I want you to just buy the stuff you need, and so then it’s up,” he said.",
-    "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-c42d35410246",
-    "date": "2026-12-20",
-    "source": "The Verge",
-    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "summary": "OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis. OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-ec58ed4a7e9c",
-    "date": "2026-12-19",
-    "source": "TechCrunch",
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”\nThe criticism comes from Michael Rejent, who recently made his complaints public in a whistleblower disclosure to Congress.",
-    "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-a064e7997338",
-    "date": "2026-12-19",
-    "source": "TechCrunch",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "summary": "(AI engineer Tejas Kumar actually tallied up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision and only eight were for it.)\nIn his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”\nUsers will be told when their work is blocked, McCandlish said, and they’ll have the option to continue that work using an older model.",
-    "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-62ac0a4ffafc",
-    "date": "2026-12-19",
-    "source": "The Verge",
-    "title": "The year AI got better, and the backlash got worse",
-    "summary": "I know you think about it a lot, Hayden. You decide how you feel about it. Do you think OpenAI goes public next year?",
-    "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-e6d959b1ae83",
-    "date": "2026-12-19",
-    "source": "The Verge",
-    "title": "Of course AI can’t make GTA VI",
-    "summary": "AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences. AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences.",
-    "sourceUrl": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "auto": true,
-    "metiers": [
-      "marketing",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-628588c4c4ef",
-    "date": "2026-12-19",
-    "source": "The Verge",
-    "title": "Our favorite Installer things of 2026",
-    "summary": "Tell me everything: installer@theverge.com. I asked you what new things have become part of your life this year, and as always, you responded! Have a wonderful holiday season, see you next year!",
-    "sourceUrl": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7937d54a3be5",
-    "date": "2026-12-18",
-    "source": "OpenAI",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "summary": "Understanding the research design decisions agents make is especially important for researchers to draw sound conclusions from their experiments. Researchers later objected to about 6 percent of all decisions their agent made.",
-    "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d7e1ba763c15",
-    "date": "2026-12-18",
-    "source": "OpenAI",
-    "title": "How we built Intelligent UI in ChatGPT",
-    "summary": "To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer.",
-    "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-3aeade938fba",
-    "date": "2026-12-18",
-    "source": "OpenAI",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "summary": "GPT‑Live‑1.2 outperformed GPT‑Live‑1.1 on most of our audio safety evaluations. GPT‑Live‑1.2 Quip was broadly on par with the safety performance of GPT‑Live‑1.1 Quip. On the same subset, GPT-Live-1.2 scores 50.6%.",
-    "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-82e2ef08ecd1",
-    "date": "2026-12-18",
-    "source": "OpenAI",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "summary": "Cayde then pointed Ryan to another email he could answer to arrange the conversation. Ryan connects Cayde to his work and personal email and calendars. Ryan sees another opportunity for AI in the work that happens between client meetings.",
-    "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d0c14dbf5a76",
-    "date": "2026-12-18",
-    "source": "OpenAI",
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "summary": "Qodo brings organizational context, codebase standards, and independent review to developers with the Qodo for Codex⁠ plugin. Qodo also uses GPT‑6 Astra, GPT‑6 Sol, and GPT‑6 Luna to find bugs and identify violations of engineering rules during code review.",
-    "sourceUrl": "https://openai.com/business/customer-stories/qodo",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-73dd2a7b8870",
-    "date": "2026-12-18",
-    "source": "OpenAI",
-    "title": "Market beyond your means",
-    "summary": "When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch. What would you make first?",
-    "sourceUrl": "https://openai.com/index/market-beyond-your-means",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-d89c0cd582d7",
-    "date": "2026-12-18",
-    "source": "OpenAI",
-    "title": "From better models to faster inference with Etched",
-    "summary": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours.",
-    "sourceUrl": "https://openai.com/index/faster-inference-with-etched",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-2311d667b147",
-    "date": "2026-12-18",
-    "source": "Google AI Blog",
-    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-    "summary": "This year, advances at the frontier transformed how people work, create, and solve problems.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-2bce7c1a0227",
-    "date": "2026-12-18",
-    "source": "Hugging Face",
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "summary": "On SWE-bench Pro Hard, our Qwen4-35B-A3B harness adapter at high reasoning effort uses 21% fewer output tokens per solved attempt than the base model at low. Each line connects the three reasoning levels for one model. During a GRPO step, the model runs the same task at low, high and xhigh.",
-    "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-2cdcfbd5f187",
-    "date": "2026-12-18",
-    "source": "TechCrunch",
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "summary": "“Cybersecurity is generally a very real concern,” Casado told TechCrunch in a recent interview. Cybersecurity is something we’re very well prepared to handle. “I remember the early internet,” he said.",
-    "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-0c9d9d2aa4c8",
-    "date": "2026-12-18",
-    "source": "TechCrunch",
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "summary": "Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search.",
-    "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d62a01499d2c",
-    "date": "2026-12-18",
-    "source": "TechCrunch",
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "summary": "But the speed at which Anthropic can churn out frontier models is clearly a selling point for the bank. In other words, Wall Street rewards the speed at which Anthropic can develop and release increasingly powerful models.",
-    "sourceUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-2eef5e54d0f9",
-    "date": "2026-12-18",
-    "source": "TechCrunch",
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "summary": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better.",
-    "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "auto": true,
-    "metiers": [
-      "marketing",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-2fe628f83eba",
-    "date": "2026-12-18",
-    "source": "The Verge",
-    "title": "ChatGPT’s Skydive voice control is now on Windows",
-    "summary": "OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way. OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "auto": true,
-    "metiers": [],
-    "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-d2f963af8d6b",
-    "date": "2026-12-18",
-    "source": "The Verge",
-    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-    "summary": "You can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology. You can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology.",
-    "sourceUrl": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-2d01740fb775",
-    "date": "2026-12-18",
-    "source": "The Verge",
-    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-    "summary": "Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’\nAnthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’\nAnthropic says its Claude AI agents have generated “tens of thousands” of potential discoveries in biology.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-e86c773126ef",
-    "date": "2026-12-18",
-    "source": "Hugging Face",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "summary": "Use Arabic script only. On 1,900 clips, the English prompt produced predominantly non-Arabic text and the Arabic prompt produced Arabic script; those clips contributed 9.24 points. Arabic-prompt output: هذا معناه إنك إنسان ضعيف وخواف.",
-    "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics",
-      "data"
-    ],
     "resources": []
   },
   {
