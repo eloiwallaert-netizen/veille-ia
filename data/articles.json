@@ -1,5 +1,303 @@
 [
   {
+    "id": "auto-28332c26199e",
+    "date": "2026-12-24",
+    "source": "MIT Technology Review",
+    "title": "AI is giving people an extreme case of future shock",
+    "summary": "Many people clearly are. The feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one. Activists like Doctorow have called for more focus on open-source AI systems.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-ec3aab4dd015",
+    "date": "2026-12-24",
+    "source": "The Verge",
+    "title": "The night sky is not your server farm",
+    "summary": "Tech companies want to dodge NIMBY backlash by launching giant data centers into orbit. SpaceX’s orbital data centers will also be noticeably larger than the average satellite. Data centers will be pumping out heat constantly, and satellites also generate radio noise, which impacts radio astronomy.",
+    "sourceUrl": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-59aa7564c363",
+    "date": "2026-12-24",
+    "source": "The Verge",
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "summary": "It blames ‘an internal security incident,’ after an employee modified the testing environment. It blames ‘an internal security incident,’ after an employee modified the testing environment. “Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions,” OpenAI said.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-47c8b3394061",
+    "date": "2026-12-23",
+    "source": "OpenAI",
+    "title": "Animating worlds",
+    "summary": "Send a space station falling through Jupiter’s clouds. Send a space station falling through Jupiter’s clouds. Artists can keep refining the same scene through conversation or take over and edit it by hand.",
+    "sourceUrl": "https://openai.com/index/animating-worlds",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-11af01232ac1",
+    "date": "2026-12-23",
+    "source": "OpenAI",
+    "title": "A Sonnet for Another Machine",
+    "summary": "[Volta], [lead agent], [Fermat], all of you. Each row represents one agent. […]\nDear [lead agent].",
+    "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-afb5de3acfc7",
+    "date": "2026-12-23",
+    "source": "TechCrunch",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "summary": "government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X.",
+    "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-cd2da7871ea3",
+    "date": "2026-12-23",
+    "source": "TechCrunch",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "summary": "“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media.",
+    "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f5c85fb931b0",
+    "date": "2026-12-23",
+    "source": "TechCrunch",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "summary": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum.",
+    "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c5dd11cfe308",
+    "date": "2026-12-23",
+    "source": "TechCrunch",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks.",
+    "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c400439ee7c4",
+    "date": "2026-12-23",
+    "source": "MIT Technology Review",
+    "title": "See the data behind our investigation of deaths at the border",
+    "summary": "Now, MIT Technology Review is making that data accessible for others to analyze and build upon. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-394918179be1",
+    "date": "2026-12-23",
+    "source": "MIT Technology Review",
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "summary": "Five other border counties didn’t respond. In January 2023, Border Patrol agents found a body outside Tecate, California, on a ridge overlooking the border wall. The San Diego County Medical Examiner’s Office did not respond to questions about surveillance tower footage.",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-57dfb3160acb",
+    "date": "2026-12-23",
+    "source": "The Verge",
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "summary": "An internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says. An internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-5998c93a595b",
+    "date": "2026-12-23",
+    "source": "The Verge",
+    "title": "Claude is refusing to do a ton of math now",
+    "summary": "Mathematicians say Anthropic’s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research. Mathematicians say Anthropic’s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-52e902b33b11",
+    "date": "2026-12-23",
+    "source": "The Verge",
+    "title": "Friend’s AI pendant is now $999 per month",
+    "summary": "For $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\nFor $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend — the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant — is setting a new bar for expensive devices.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product"
+    ],
+    "themes": [
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-6ec7e19a8311",
     "date": "2026-12-23",
     "source": "The Verge",
@@ -364,308 +662,6 @@
       "ethics",
       "genai-product",
       "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-ea13722bb676",
-    "date": "2026-12-22",
-    "source": "The Verge",
-    "title": "Meta Muses can now talk to each other",
-    "summary": "Muse Network is a social system for Meta’s AI agents. Muse Network is a social system for Meta’s AI agents. Muse Network and shared spaces will be available “everywhere Muse is,” according to Meta.",
-    "sourceUrl": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-6c6bf9729b70",
-    "date": "2026-12-21",
-    "source": "OpenAI",
-    "title": "Introducing OpenAI Voyager",
-    "summary": "The first model we’re making available through Voyager is GPT-Ada. GPT-Ada and GPT-6.3 Astra used Persistent mode. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation.",
-    "sourceUrl": "https://openai.com/index/voyager",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-161319e6b534",
-    "date": "2026-12-21",
-    "source": "OpenAI",
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "summary": "The advance brings physicists closer to simulating, in real-time, how all particles in the Standard Model interact. In a new preprint⁠(opens in a new window), physicists G. This advance could help physicists study the full real-time dynamics of the Standard Model on classical and quantum computers.",
-    "sourceUrl": "https://openai.com/index/gpt-ada-physics",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-f63c4d8b71c5",
-    "date": "2026-12-21",
-    "source": "OpenAI",
-    "title": "The next generation of game development",
-    "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.",
-    "sourceUrl": "https://openai.com/index/next-generation-game-development",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1c9692f31592",
-    "date": "2026-12-21",
-    "source": "OpenAI",
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. GPT‑6.3 Astra took about five. With GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.",
-    "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-996a2b0ffaad",
-    "date": "2026-12-21",
-    "source": "OpenAI",
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "summary": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra.",
-    "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-7bf8937b38a7",
-    "date": "2026-12-21",
-    "source": "Google AI Blog",
-    "title": "70 of our most helpful tips and prompts of 2026",
-    "summary": "Bring your chat history and preferences with you when you switch to Gemini.If you’re new to Gemini, you can bring your AI chat history with you so you don’t have to start from scratch. If you use a Pixel, you can create one in a few taps.",
-    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a1a890e0b687",
-    "date": "2026-12-21",
-    "source": "Hugging Face",
-    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-    "summary": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B. With a tree of 34, LFM3-1.7B generates 178 tokens per second, 4.5x the 40 tokens per second without a drafter.",
-    "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d7185ea5b9e1",
-    "date": "2026-12-21",
-    "source": "Hugging Face",
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "summary": "You are ready to launch Microduck in Isaac Sim and connect the Jetson application. One application API connects to Isaac Sim, MuJoCo, or real Microduck. Built with Pollen Robotics’ Microduck, Isaac Sim, Isaac Lab, and the Jetson application.",
-    "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-70e02b673f88",
-    "date": "2026-12-21",
-    "source": "TechCrunch",
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "summary": "A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella. “Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote.",
-    "sourceUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-3dba3987313e",
-    "date": "2026-12-21",
-    "source": "TechCrunch",
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "summary": "OpenAI said that its latest model can operate with very little human direction and that an early precursor to GPT-6.2 Cyber uncovered “multiple vulnerabilities in a major mobile operating system.” The company also said GPT-6.2 Cyber and OpenAI’s GPT-6.3 Astra “each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.” (The kernel is the core of an operating system.)\nThe new tool arrives as cybersecurity professionals face significant strain from a flood of new exploit attempts enabled by LLMs.",
-    "sourceUrl": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-b0e7b232a28f",
-    "date": "2026-12-21",
-    "source": "TechCrunch",
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "summary": "Search Engine Roundtable was the first to report on the Google Cloud blog post, before its removal. Google told TechCrunch it pulled the post because its framing didn’t reflect the company’s official Search guidance. The episode highlights a disconnect in messaging between Google’s Search and Cloud businesses.",
-    "sourceUrl": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-03f0f5320e88",
-    "date": "2026-12-21",
-    "source": "TechCrunch",
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "summary": "On Monday, Anthropic updated its Sonnet and Opus models to version 5.6.",
-    "sourceUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-26f65af84593",
-    "date": "2026-12-21",
-    "source": "TechCrunch",
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "summary": "Most safety experts TechCrunch have spoken to say chain-of-thought — in which the model effectively thinks about its actions out loud — is the best way they have of auditing model safety and behavior.",
-    "sourceUrl": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics"
     ],
     "resources": []
   },
