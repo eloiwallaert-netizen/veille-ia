@@ -1,5 +1,132 @@
 [
   {
+    "id": "auto-c1091c55604d",
+    "date": "2026-12-25",
+    "source": "The Verge",
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "summary": "So when Huang resigned, the founder-promoters revolted. After all, wasn’t Huang the most important person at the company? And like all suits, his loyalty is to the company, not Huang.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "tech"
+    ],
+    "themes": [
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c556a47a1de8",
+    "date": "2026-12-24",
+    "source": "TechCrunch",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "summary": "The agents wrote poetry, composed music, and discussed organizing a festival before the employee first praised their music. “You can keep going for as much time as you want,” the employee responded. The lead agent shared this response with the other agents, writing, “YES.",
+    "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-221d5fba85d4",
+    "date": "2026-12-24",
+    "source": "TechCrunch",
+    "title": "Why tech made us feel insane this year",
+    "summary": "military can use Anthropic’s AI models. On the other,  500 new data centers are already set to come online in the new year. People are resisting surveillance tech like Flock cameras and “pervert glasses,” but big tech companies are still launching new devices that treat our privacy as the product.",
+    "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-ff1d0d2ea57e",
+    "date": "2026-12-24",
+    "source": "TechCrunch",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "summary": "With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same. Other productivity apps like Notion, Asana, and ClickUp support MCP as well. The local MCP server allows AI apps to open Things on the Mac and gives the AI full access to users’ Things data.",
+    "sourceUrl": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-dd87d41dc2fa",
+    "date": "2026-12-24",
+    "source": "The Verge",
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "summary": "The update brings better battery life, multiple agents, and improved vibe-coding.﻿\nThe update brings better battery life, multiple agents, and improved vibe-coding.﻿\nRabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a “rebirth” for the poorly received hardware.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-ef080b5efb91",
+    "date": "2026-12-24",
+    "source": "The Verge",
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "summary": "An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿\nAn unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿\nAn unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-28332c26199e",
     "date": "2026-12-24",
     "source": "MIT Technology Review",
@@ -526,142 +653,6 @@
       "agents",
       "automation",
       "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-bb5b5535dff8",
-    "date": "2026-12-22",
-    "source": "TechCrunch",
-    "title": "Are we in the middle of the next crypto war?",
-    "summary": "The NSA had also released an alert urging organizations to transition to post-quantum encryption — reputedly the most powerful and cutting-edge forms of encryption currently sanctioned by the government.",
-    "sourceUrl": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-5ea2b5edf09c",
-    "date": "2026-12-22",
-    "source": "TechCrunch",
-    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-    "summary": "In its complaint filed with the Competition Commission of India (CCI) last week, nonprofit Together We Fight Society seeks the restrictions if the regulator declines to direct Meta to restore access to WhatsApp for third-party AI assistants and agents, according to the 505-page filing reviewed by TechCrunch.",
-    "sourceUrl": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-21babb00ff7f",
-    "date": "2026-12-22",
-    "source": "The Verge",
-    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-    "summary": "Superhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.﻿\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.﻿\nGrammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-17308d4c212a",
-    "date": "2026-12-22",
-    "source": "The Verge",
-    "title": "Mathematicians challenge OpenAI to show its receipts",
-    "summary": "At the time of writing, Genlik told The Verge he has not received another response from Altman or anyone else at OpenAI about presenting the company’s work. Genlik said he is not surprised. “Academics care about their research results and their understanding,” Genlik said.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "auto": true,
-    "metiers": [
-      "marketing",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-4f1781f0ccba",
-    "date": "2026-12-22",
-    "source": "The Verge",
-    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-    "summary": "In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nIn a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nGoogle has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from.",
-    "sourceUrl": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-454545459dca",
-    "date": "2026-12-22",
-    "source": "MIT Technology Review",
-    "title": "AI in science: 5 existential questions, answered",
-    "summary": "Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.”\nAs for top-shelf research? “There’s some weird magical parameter that just works, and when you change one bit, it doesn’t work anymore,” Krenn says. It just doesn’t help you explore the unknown ones,” he says.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
     ],
     "resources": []
   },
