@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-a8120882957d",
+    "date": "2026-12-25",
+    "source": "TechCrunch",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "summary": "He has since joined Coefficient Giving, a major funder of AI safety work. David Robinson — Robinson led the writing of safety reports that accompanied OpenAI’s major product launches. He is moving on to join independent AI safety evaluator METR.",
+    "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-c1091c55604d",
     "date": "2026-12-25",
     "source": "The Verge",
@@ -630,29 +654,6 @@
       "automation",
       "ethics",
       "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-d06ce4079344",
-    "date": "2026-12-22",
-    "source": "TechCrunch",
-    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-    "summary": "Meta says that users can also share the “spaces” they built with their Muse with those in their Muse Network. Users can access the Muse Network from the Muse app’s side menu or ask their Muse to send an invitation directly to another person.",
-    "sourceUrl": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics"
     ],
     "resources": []
   },
