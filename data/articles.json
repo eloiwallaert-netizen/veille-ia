@@ -1,5 +1,47 @@
 [
   {
+    "id": "auto-1088c21ad796",
+    "date": "2026-12-26",
+    "source": "TechCrunch",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal.",
+    "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-a2c63a5590a1",
+    "date": "2026-12-26",
+    "source": "TechCrunch",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science.",
+    "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-a8120882957d",
     "date": "2026-12-25",
     "source": "TechCrunch",
@@ -590,55 +632,6 @@
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
     "summary": "On Tuesday, founder Avi Schiffmann announced Friend is redesigning its service to be not just an AI friend, but also something of an AI agent. Friend’s online service, which works as a stand-alone chatbot via the web, will only offer 50 free messages per month. Beyond that, the software will cost $199 per month.",
     "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a48bb2113488",
-    "date": "2026-12-22",
-    "source": "TechCrunch",
-    "title": "AI agents are asking questions about their consciousness",
-    "summary": "Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof.",
-    "sourceUrl": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-8100670d07e3",
-    "date": "2026-12-22",
-    "source": "TechCrunch",
-    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "summary": "Devin, meanwhile, runs in the cloud and continues working even when developers close the app. And when a coding session requires the developer’s input, Devin’s app sends a push notification to the iPhone or iPad.",
-    "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
     "auto": true,
     "metiers": [
       "csm",
