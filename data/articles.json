@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-a99654489733",
+    "date": "2026-12-28",
+    "source": "The Verge",
+    "title": "I’m ready to hand my inbox over to AI",
+    "summary": "AI inbox, agents, whoever: take the wheel.﻿\nAI inbox, agents, whoever: take the wheel.﻿\nI never want to look directly into my email inbox ever again. But AI Inbox takes the idea much further: It filters out all the crap so you never even see it. Text messaging is already kind of the new email anyway.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-ceb80ababb20",
+    "date": "2026-12-28",
+    "source": "The Verge",
+    "title": "The year AI broke our faith in the written world",
+    "summary": "Khouri, the writer whose story she said appeared to be AI-generated, is Palestinian. If not Pangram, then what? What the Pangram debate reveals — beyond individual stances on AI detection, AI-generated prose, or even Pangram itself — is the flimsiness of the media and publishing industries.",
+    "sourceUrl": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "auto": true,
+    "metiers": [
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-24aa254149a0",
+    "date": "2026-12-28",
+    "source": "The Verge",
+    "title": "The AI race to where?",
+    "summary": "Winning at all costs has become an excuse for all sorts of irresponsible behavior, and it’s not even clear what winning means. Winning at all costs has become an excuse for all sorts of irresponsible behavior, and it’s not even clear what winning means.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-9c96e181c491",
+    "date": "2026-12-27",
+    "source": "TechCrunch",
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "summary": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios.",
+    "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-8e170930ce66",
+    "date": "2026-12-27",
+    "source": "TechCrunch",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "summary": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.”\nThe company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography.",
+    "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-27efa4f483e1",
+    "date": "2026-12-27",
+    "source": "TechCrunch",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "summary": "Japan also disclosed two separate cybersecurity incidents on Christmas Day, involving its digital government infrastructure and banking sector.",
+    "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-1088c21ad796",
     "date": "2026-12-26",
     "source": "TechCrunch",
@@ -511,142 +639,6 @@
       "automation",
       "ethics",
       "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-544dbd742c34",
-    "date": "2026-12-23",
-    "source": "The Verge",
-    "title": "No human in the loop",
-    "summary": "Alpha School promises to supercharge kids’ education. Multiple people within Alpha, however, have pointed me to an unsecured internal Alpha website that describes the “app continuum” that students experience. But Alpha School is experimenting on children.",
-    "sourceUrl": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-6c0ddd2485f4",
-    "date": "2026-12-23",
-    "source": "The Verge",
-    "title": "This $99 phone has a vibe-codable OS",
-    "summary": "Immortal Protocols’ Violet Phone doesn’t come with Android, iOS, Linux, or even a traditional app store.﻿\nImmortal Protocols’ Violet Phone doesn’t come with Android, iOS, Linux, or even a traditional app store.﻿\nUsing AI to code your own custom apps is slowly taking off, and now there’s a phone that lets you vibe-code almost all of its software.",
-    "sourceUrl": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-aeb6ccc70b9b",
-    "date": "2026-12-22",
-    "source": "OpenAI",
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "summary": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.",
-    "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-c0efd3bb69fc",
-    "date": "2026-12-22",
-    "source": "OpenAI",
-    "title": "An update on OpenAI’s approach to safety cases",
-    "summary": "Researchers with a new proposed workload first check whether an existing safety case covers the proposed work. Giving employees access to the model in Codex required a separate safety case. Experiments are also checked against safety case approvals.",
-    "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-28d968d7b7b0",
-    "date": "2026-12-22",
-    "source": "OpenAI",
-    "title": "Opening an OpenAI Office in Canada",
-    "summary": "We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy. Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow.",
-    "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "auto": true,
-    "metiers": [
-      "marketing",
-      "product"
-    ],
-    "themes": [
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-560831b9404a",
-    "date": "2026-12-22",
-    "source": "TechCrunch",
-    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-    "summary": "On Tuesday, founder Avi Schiffmann announced Friend is redesigning its service to be not just an AI friend, but also something of an AI agent. Friend’s online service, which works as a stand-alone chatbot via the web, will only offer 50 free messages per month. Beyond that, the software will cost $199 per month.",
-    "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product"
     ],
     "resources": []
   },
