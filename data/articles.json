@@ -1,5 +1,197 @@
 [
   {
+    "id": "auto-91e4d69ff76f",
+    "date": "2026-12-29",
+    "source": "The Verge",
+    "title": "PlayStation has been training AI on your personal data for months",
+    "summary": "The policy update took effect in September, and doesn’t give gamers a clear way to opt-out.﻿\nThe policy update took effect in September, and doesn’t give gamers a clear way to opt-out.﻿\nSony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week.",
+    "sourceUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-6577ca1e06b8",
+    "date": "2026-12-29",
+    "source": "The Verge",
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "summary": "You can turn a Claude chat into a doc, or you can turn a doc into a slide deck with a prompt. Claude will let you turn a doc into slides with the click of a button. I had Claude make a slide deck by accident.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "auto": true,
+    "metiers": [
+      "marketing",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-0c742d8bacd1",
+    "date": "2026-12-29",
+    "source": "The Verge",
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "summary": "Incoming House Oversight Committee Chair Robert Garcia (D-CA) demanded that Trump’s sons, executives at the Trump Organization, preserve documents related to their cryptocurrency venture, World Liberty Financial.",
+    "sourceUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "automation",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-711573dcb633",
+    "date": "2026-12-29",
+    "source": "The Verge",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "summary": "The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.﻿\nThe undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.﻿\nAnthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users’ devices, following backlash that described the inspection feature as “spyware.” The undisclosed “Umber Finch” module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-4489be778a72",
+    "date": "2026-12-28",
+    "source": "Google AI Blog",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "summary": "We're sharing six ways Google Search and AI Mode can help you stick to your 2027 resolutions. We've added new tools in Search to help you turn your personal goals into clear action plans. Search can help you make the most of your offline time by helping you find and book activities.",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops"
+    ],
+    "themes": [
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-a5afb46d3620",
+    "date": "2026-12-28",
+    "source": "TechCrunch",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "summary": "The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs. tech employers announced 178,450 job cuts through November, up 16%, according to Challenger, Gray & Christmas.",
+    "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-89a3a6fec923",
+    "date": "2026-12-28",
+    "source": "TechCrunch",
+    "title": "Can a word-guessing game keep AI under control?",
+    "summary": "Yet the two models looked identical by one measure OpenAI now wants to use to pace AI development. Better post-training.”\n​​So how much better could AI models get if their perplexity scores stopped improving altogether?",
+    "sourceUrl": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-c7432ebaf234",
+    "date": "2026-12-28",
+    "source": "TechCrunch",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "summary": "“But ElevenLabs just executed really well,” Toews said. “Is this a space that you have a right to win?” Tong said. “You have to deliver real value to your customers in that first year,” Tong said.",
+    "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-15b7a4e9afca",
+    "date": "2026-12-28",
+    "source": "The Verge",
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "summary": "Trump claims the bill will ‘damage’ US relations with China. Trump claims the bill will ‘damage’ US relations with China. Even without Trump’s signature, the Export Controls Modernization Act of 2026 can still go into effect.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-a99654489733",
     "date": "2026-12-28",
     "source": "The Verge",
@@ -446,199 +638,6 @@
     ],
     "themes": [
       "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-cd2da7871ea3",
-    "date": "2026-12-23",
-    "source": "TechCrunch",
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "summary": "“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media.",
-    "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-f5c85fb931b0",
-    "date": "2026-12-23",
-    "source": "TechCrunch",
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "summary": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum.",
-    "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-c5dd11cfe308",
-    "date": "2026-12-23",
-    "source": "TechCrunch",
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks.",
-    "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-c400439ee7c4",
-    "date": "2026-12-23",
-    "source": "MIT Technology Review",
-    "title": "See the data behind our investigation of deaths at the border",
-    "summary": "Now, MIT Technology Review is making that data accessible for others to analyze and build upon. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-394918179be1",
-    "date": "2026-12-23",
-    "source": "MIT Technology Review",
-    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-    "summary": "Five other border counties didn’t respond. In January 2023, Border Patrol agents found a body outside Tecate, California, on a ridge overlooking the border wall. The San Diego County Medical Examiner’s Office did not respond to questions about surveillance tower footage.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-57dfb3160acb",
-    "date": "2026-12-23",
-    "source": "The Verge",
-    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "summary": "An internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says. An internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-5998c93a595b",
-    "date": "2026-12-23",
-    "source": "The Verge",
-    "title": "Claude is refusing to do a ton of math now",
-    "summary": "Mathematicians say Anthropic’s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research. Mathematicians say Anthropic’s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops",
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-52e902b33b11",
-    "date": "2026-12-23",
-    "source": "The Verge",
-    "title": "Friend’s AI pendant is now $999 per month",
-    "summary": "For $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\nFor $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend — the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant — is setting a new bar for expensive devices.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    "auto": true,
-    "metiers": [
-      "marketing",
-      "product"
-    ],
-    "themes": [
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-6ec7e19a8311",
-    "date": "2026-12-23",
-    "source": "The Verge",
-    "title": "Meta is glasslighting me on smart glasses privacy",
-    "summary": "It was Google’s new smart glasses that prompted Meta to reach out. According to Meta, those privacy features already existed. When Meta did finally answer, I was directed by Richards to Meta’s smart glasses privacy policy website.",
-    "sourceUrl": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "automation",
-      "ethics",
-      "data"
     ],
     "resources": []
   },
