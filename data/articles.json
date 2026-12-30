@@ -1,5 +1,237 @@
 [
   {
+    "id": "auto-fe00794231f4",
+    "date": "2026-12-30",
+    "source": "TechCrunch",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "summary": "While Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy.",
+    "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-14b2d5809146",
+    "date": "2026-12-30",
+    "source": "The Verge",
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. These companies buy Nvidia chips, and Nvidia props them up. And CoreWeave, famously, buys Nvidia chips — and then, apparently, rents them right back to Nvidia.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
+    "id": "auto-8914a7e81871",
+    "date": "2026-12-30",
+    "source": "The Verge",
+    "title": "The year AI hacked it all",
+    "summary": "After the high-profile cybersecurity incidents this past summer, OpenAI worked up its own transparency report about the Hugging Face hack — and also hired METR and Redwood Research to conduct a separate investigation.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-b0383381971f",
+    "date": "2026-12-30",
+    "source": "The Verge",
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "summary": "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. Starting January 31, 2027, the Camera Coach feature will no longer be available in the Pixel Camera app.",
+    "sourceUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "ops",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-17a126bdef40",
+    "date": "2026-12-29",
+    "source": "Google AI Blog",
+    "title": "60 of our biggest announcements in 2026",
+    "summary": "January 2026 brought new Gemini features to Gmail. Gmail and Chrome added new Gemini features, and Personal Intelligence connected the Gemini app to people's Google apps.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-8f5e311dbe36",
+    "date": "2026-12-29",
+    "source": "Google AI Blog",
+    "title": "The latest AI news we announced in December 2026",
+    "summary": "Lyria 4 is now available in Google Flow Music, the Gemini API, AI Studio, Gemini for business, the Gemini app and YouTube. Experience natural, real-time conversations with Gemini Live 1 and Gemini Live Duplex 1. Get sharper, faster answers in Gemini Notebook.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-64ebc72ed8fe",
+    "date": "2026-12-29",
+    "source": "TechCrunch",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "summary": "TechCrunch reporter Rebecca Bellan spoke to numerous sources for this deal scoop about semiconductor startup Positron. After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to $1 billion.",
+    "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-9228559bb965",
+    "date": "2026-12-29",
+    "source": "TechCrunch",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "summary": "XPeng plans to begin mass production of its IRON humanoid robot in January 2027. XPeng aims to begin mass production of IRON in January. “[Humanoid robots] will be our third growth driver,” He told TechCrunch, adding that cars remain the company’s core business, followed by international expansion.",
+    "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-7bb400675315",
+    "date": "2026-12-29",
+    "source": "TechCrunch",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "summary": "In March 2026, Nvidia invested $30 billion into OpenAI’s mammoth $122 billion funding round. Nvidia participated in the round. Nvidia participated in the round, which valued the AI startup at $3 billion.",
+    "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-bb7cf6f444d2",
+    "date": "2026-12-29",
+    "source": "TechCrunch",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "summary": "Frontier labs and infrastructure providers are betting enormous amounts of capital on future demand for AI, yet increasingly capable open-weight models and more efficient inference could make intelligence itself increasingly cheap. Many investors TechCrunch spoke to think GPU rental prices will increase.",
+    "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-f8c877cc7fa4",
+    "date": "2026-12-29",
+    "source": "The Verge",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "summary": "Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\nAlexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\nAlexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point, reports The New York Times.",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "auto": true,
+    "metiers": [],
+    "themes": [],
+    "resources": []
+  },
+  {
     "id": "auto-91e4d69ff76f",
     "date": "2026-12-29",
     "source": "The Verge",
@@ -402,242 +634,6 @@
     "themes": [
       "ethics",
       "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-c556a47a1de8",
-    "date": "2026-12-24",
-    "source": "TechCrunch",
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "summary": "The agents wrote poetry, composed music, and discussed organizing a festival before the employee first praised their music. “You can keep going for as much time as you want,” the employee responded. The lead agent shared this response with the other agents, writing, “YES.",
-    "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-221d5fba85d4",
-    "date": "2026-12-24",
-    "source": "TechCrunch",
-    "title": "Why tech made us feel insane this year",
-    "summary": "military can use Anthropic’s AI models. On the other,  500 new data centers are already set to come online in the new year. People are resisting surveillance tech like Flock cameras and “pervert glasses,” but big tech companies are still launching new devices that treat our privacy as the product.",
-    "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-ff1d0d2ea57e",
-    "date": "2026-12-24",
-    "source": "TechCrunch",
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "summary": "With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same. Other productivity apps like Notion, Asana, and ClickUp support MCP as well. The local MCP server allows AI apps to open Things on the Mac and gives the AI full access to users’ Things data.",
-    "sourceUrl": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "marketing",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-dd87d41dc2fa",
-    "date": "2026-12-24",
-    "source": "The Verge",
-    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-    "summary": "The update brings better battery life, multiple agents, and improved vibe-coding.﻿\nThe update brings better battery life, multiple agents, and improved vibe-coding.﻿\nRabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a “rebirth” for the poorly received hardware.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-ef080b5efb91",
-    "date": "2026-12-24",
-    "source": "The Verge",
-    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-    "summary": "An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿\nAn unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿\nAn unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-28332c26199e",
-    "date": "2026-12-24",
-    "source": "MIT Technology Review",
-    "title": "AI is giving people an extreme case of future shock",
-    "summary": "Many people clearly are. The feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one. Activists like Doctorow have called for more focus on open-source AI systems.",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-ec3aab4dd015",
-    "date": "2026-12-24",
-    "source": "The Verge",
-    "title": "The night sky is not your server farm",
-    "summary": "Tech companies want to dodge NIMBY backlash by launching giant data centers into orbit. SpaceX’s orbital data centers will also be noticeably larger than the average satellite. Data centers will be pumping out heat constantly, and satellites also generate radio noise, which impacts radio astronomy.",
-    "sourceUrl": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-59aa7564c363",
-    "date": "2026-12-24",
-    "source": "The Verge",
-    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-    "summary": "It blames ‘an internal security incident,’ after an employee modified the testing environment. It blames ‘an internal security incident,’ after an employee modified the testing environment. “Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions,” OpenAI said.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-47c8b3394061",
-    "date": "2026-12-23",
-    "source": "OpenAI",
-    "title": "Animating worlds",
-    "summary": "Send a space station falling through Jupiter’s clouds. Send a space station falling through Jupiter’s clouds. Artists can keep refining the same scene through conversation or take over and edit it by hand.",
-    "sourceUrl": "https://openai.com/index/animating-worlds",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-11af01232ac1",
-    "date": "2026-12-23",
-    "source": "OpenAI",
-    "title": "A Sonnet for Another Machine",
-    "summary": "[Volta], [lead agent], [Fermat], all of you. Each row represents one agent. […]\nDear [lead agent].",
-    "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "automation",
-      "ethics",
-      "genai-product",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-afb5de3acfc7",
-    "date": "2026-12-23",
-    "source": "TechCrunch",
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "summary": "government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X.",
-    "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "auto": true,
-    "metiers": [
-      "management",
-      "ops"
-    ],
-    "themes": [
-      "ethics"
     ],
     "resources": []
   },
