@@ -1,5 +1,67 @@
 [
   {
+    "id": "auto-c6effd7a310e",
+    "date": "2026-12-31",
+    "source": "The Verge",
+    "title": "2026’s biggest power play",
+    "summary": "Intersect would develop, own, and operate clean energy projects co-located with Google data centers. Gina Hinojosa campaigned on a data center moratorium. A data center project is more than a data center, coalition members quickly found.",
+    "sourceUrl": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "agents",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-d790ec403df2",
+    "date": "2026-12-30",
+    "source": "TechCrunch",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "summary": "Google is always testing new features, so before the next time we update this article, you might encounter some other pesky AI features that you don’t need.",
+    "sourceUrl": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "auto": true,
+    "metiers": [
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "ethics",
+      "genai-product"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-cbb9f8e25f6f",
+    "date": "2026-12-30",
+    "source": "The Verge",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "summary": "Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.﻿\nHackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.﻿\nThe FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+    "sourceUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "auto": true,
+    "metiers": [
+      "product",
+      "tech"
+    ],
+    "themes": [
+      "llm"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-fe00794231f4",
     "date": "2026-12-30",
     "source": "TechCrunch",
@@ -565,75 +627,6 @@
     ],
     "themes": [
       "llm"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a2c63a5590a1",
-    "date": "2026-12-26",
-    "source": "TechCrunch",
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science.",
-    "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-a8120882957d",
-    "date": "2026-12-25",
-    "source": "TechCrunch",
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "summary": "He has since joined Coefficient Giving, a major funder of AI safety work. David Robinson — Robinson led the writing of safety reports that accompanied OpenAI’s major product launches. He is moving on to join independent AI safety evaluator METR.",
-    "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "data"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-c1091c55604d",
-    "date": "2026-12-25",
-    "source": "The Verge",
-    "title": "Jensen Huang and the dark side of the founder myth",
-    "summary": "So when Huang resigned, the founder-promoters revolted. After all, wasn’t Huang the most important person at the company? And like all suits, his loyalty is to the company, not Huang.",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "tech"
-    ],
-    "themes": [
-      "ethics",
-      "data"
     ],
     "resources": []
   },
