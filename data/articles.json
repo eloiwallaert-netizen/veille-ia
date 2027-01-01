@@ -1,5 +1,77 @@
 [
   {
+    "id": "auto-c6fd94d5401c",
+    "date": "2027-01-01",
+    "source": "The Verge",
+    "title": "Meet the new tech laws of 2027",
+    "summary": "New tech rules are now in force, from California to New York. New tech rules are now in force, from California to New York. New York’s new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st.",
+    "sourceUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "automation",
+      "ethics",
+      "genai-product",
+      "data"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-a1e8725328a2",
+    "date": "2026-12-31",
+    "source": "TechCrunch",
+    "title": "AI is coming up with math that even experts find strange",
+    "summary": "AI might actually be coming up with new ideas now. As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science.",
+    "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents"
+    ],
+    "resources": []
+  },
+  {
+    "id": "auto-787488f77b6e",
+    "date": "2026-12-31",
+    "source": "TechCrunch",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "summary": "Vibe-coding startup Anything announced in December 2026 that it would discontinue its AI-powered app builder, just over a year after raising $11 million at a $100 million valuation. Agent Builder and the company’s Evals product were shut down on November 30, 2026. The platform shut down in March 2026.",
+    "sourceUrl": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "auto": true,
+    "metiers": [
+      "csm",
+      "management",
+      "marketing",
+      "ops",
+      "product",
+      "sales",
+      "tech"
+    ],
+    "themes": [
+      "llm",
+      "agents",
+      "automation",
+      "ethics",
+      "genai-product",
+      "nocode"
+    ],
+    "resources": []
+  },
+  {
     "id": "auto-c6effd7a310e",
     "date": "2026-12-31",
     "source": "The Verge",
@@ -564,70 +636,6 @@
     "auto": true,
     "metiers": [],
     "themes": [],
-    "resources": []
-  },
-  {
-    "id": "auto-8e170930ce66",
-    "date": "2026-12-27",
-    "source": "TechCrunch",
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "summary": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.”\nThe company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography.",
-    "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "marketing",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "llm",
-      "agents",
-      "ethics",
-      "genai-product"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-27efa4f483e1",
-    "date": "2026-12-27",
-    "source": "TechCrunch",
-    "title": "Asia-Pacific ends 2026 on high cyber alert",
-    "summary": "Japan also disclosed two separate cybersecurity incidents on Christmas Day, involving its digital government infrastructure and banking sector.",
-    "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "auto": true,
-    "metiers": [
-      "csm",
-      "management",
-      "ops",
-      "product",
-      "sales",
-      "tech"
-    ],
-    "themes": [
-      "agents",
-      "ethics"
-    ],
-    "resources": []
-  },
-  {
-    "id": "auto-1088c21ad796",
-    "date": "2026-12-26",
-    "source": "TechCrunch",
-    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal.",
-    "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "auto": true,
-    "metiers": [
-      "product",
-      "tech"
-    ],
-    "themes": [
-      "llm"
-    ],
     "resources": []
   },
   {
